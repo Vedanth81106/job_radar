@@ -64,54 +64,41 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeFg3ZFNuUi10bkRpZlhCdENXaWdkZXZqWHN4cTgxMjNtaVNYWldqWEk5Vi1vMnc3OEhtRUNZclR1TUh2cy1ncHBhamNnZVdhLVV3UUhJQ0NUMU8zSFZWNTJ0bi14WnhNcEFNWERmbnc2ZXlHVVRzXzlma0dDZ3pDZklvZVRlSmRiTkdMNnBDVWdBc21NNEhrS3dhcERZZVRDQWdHQktVWlNaVk9sRDNBOFdvaUVRZUlzZ3JDSF9Uek5iMzZkbkJFb01zM2LSAdIBQVVfeXFMTXczSXgtVXRKdGg0bHA0bHh0MkN6TE5FRHJXMjNkUUtyVk1kV19LOEVlOUFCRVdYaFJFbGNFQUpGYkJrTkFBMmxZRl9DVXV5RC1hZXVoMFRvQjQyMXhLNUZUTFc3UHkxRTdPS2M4V2d6enpkZkFHYkJ0QnoyYk1xb1R0bW1oNHo4bVE2TmVxejR2bGZrS0lQd2tPT25sMU93bU1Ob0JON1hVdXNKT1RqU2Z2ZVU2TGUyeENPeUFtT2YwQ0dVQ21mRnNqNTlwZE9VNW5R?oc=5",
    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQXJ5UmgzTmxnX0NEYzNkOVNHTnVGQlZnc2RWQ0RMRXdOV0lVbS1RSW8tb1FIUzJic0VlZ3RaQXBrRzV5QllhZ0Q5YXpTWExhc0t6X3NHZGFzRFhoQTdVWjA3VVpSY3RaMV95MFRaYUlKN3hiLWZ3N3BMczlrdE1OUjVzZmE1ay1FMGxoUGJodHNsdjdoQmNmSWt6STYxdW8zMktUZmE3M0dud2FWcDdLSEtlOGZzQ09QQlQxOQ?oc=5",
    "https://news.google.com/rss/articles/CBMibkFVX3lxTE96cUJscHJaaXB0RzdpaGNqNzJIUHJkV3RuWmRzbF9kZ1hSTi0tRWNja0hUaTRiclpWclc3TW5QVEhTSDd6Njk5Si1zZTJkeVdINTcyNXNMenB4MzZyNzBSZG1CVDZEeHNSWEduUmVB?oc=5",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pdjVBM1lVQ2FJd1ZWTzhIVm5hZ2pQOGgzRFpUczVzNnpfWlJJVmRhUnJSeWpmMmhsU2xjdWhpYWNBRERsMkhCcERKcEhNUmhuVG5yN0JOQV9lREd6YzBJZnJCdk1qZU5TTUw5RXEwTl9QUTFLbDdET2Z1bw?oc=5"
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pdjVBM1lVQ2FJd1ZWTzhIVm5hZ2pQOGgzRFpUczVzNnpfWlJJVmRhUnJSeWpmMmhsU2xjdWhpYWNBRERsMkhCcERKcEhNUmhuVG5yN0JOQV9lREd6YzBJZnJCdk1qZU5TTUw5RXEwTl9QUTFLbDdET2Z1bw?oc=5",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CU3NBb2NVZ1MwZThLLXFtX0p0NjZuRFkyQXpFVFdyNGRJLVB5bHEwS0VWUlpQSGx3RlU2QVFIbGtUa3pfSmQ2eVhVWl9HZE5OeVBNNl80LW9xWVJDUDZrcjJvVDNkYjlaWWpqeg?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xcU1tT0FTQUE4YVFER3VUWEhvT0V2MHpLQkV3SXdfVGtmbUxHQTU5QlRPU0dkLW5Oa1FYaVZhcDFfQ084Y1AyNFhNUXl2WllyOU8wZVJVQ1BpeXBWaGpyNXhWMlZRcHBXai1hYlNZc2M0Y3VKOUE?oc=5",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpbnJwVzdVdXp4NnVCQ05SUWZrVFRZdmwyRTlMY3I4ZDNPNC1aUmNtTkxpdkpkV091VUhlbGk0ejZiZm5OR2xrdVRGb21BdVFYVEE0WEpoTUs4Ql8zcktNUzZhWWpqWTVrMjctdk9NSk5nY21lbTFRSXBB?oc=5"
   ],
   "titles": []
  },
  "failures": {
   "atlassian": {
-   "count": 1,
+   "count": 2,
    "error": "ValueError: no listings (feed address changed?)"
   },
   "wd:adobe/external_experienced": {
-   "count": 1,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 1,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 1,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
-  "wd:intel/External": {
-   "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
-  },
-  "wd:mastercard/Campus": {
-   "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
-  },
-  "wd:mastercard/CorporateCareers": {
-   "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
-  },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 1,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 1,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:visa/Visa": {
-   "count": 1,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
-  },
-  "wd:visa/Visa_Talent_Portal": {
-   "count": 1,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
  "fix_interndoor_closed": true,
@@ -126,7 +113,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-19T21:35:24+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -149,7 +136,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
-   "last_seen": "2026-12-19T21:35:24+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -172,7 +159,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -195,7 +182,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -218,7 +205,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "posted_kind": "posted",
@@ -241,7 +228,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "posted_kind": "posted",
@@ -264,7 +251,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Hyderabad, Telang\u0101na, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -287,7 +274,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "posted_kind": "posted",
@@ -310,7 +297,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/155175",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bangalore, India",
    "posted": "2026-08-06",
    "posted_kind": "posted",
@@ -333,7 +320,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "posted_kind": "posted",
@@ -356,7 +343,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://job-boards.greenhouse.io/cloudsek/jobs/6115382004",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27",
    "posted_kind": "posted",
@@ -379,7 +366,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -402,7 +389,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -425,7 +412,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -448,7 +435,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-11-11",
    "posted_kind": "posted",
@@ -471,7 +458,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
-   "last_seen": "2026-12-19T19:55:37+00:00",
+   "last_seen": "2026-12-19T22:13:39+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -803,7 +790,11 @@
   "2026-12-19T20:01:05+00:00",
   "2026-12-19T20:31:05+00:00",
   "2026-12-19T21:03:28+00:00",
-  "2026-12-19T21:35:24+00:00"
+  "2026-12-19T21:35:24+00:00",
+  "2026-12-19T22:07:29+00:00",
+  "2026-12-19T22:08:55+00:00",
+  "2026-12-19T22:10:23+00:00",
+  "2026-12-19T22:13:39+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -848,7 +839,7 @@
   },
   "gh:anthropic": {
    "capped": false,
-   "fetched": 726,
+   "fetched": 727,
    "note": ""
   },
   "gh:asana": {
@@ -1011,10 +1002,30 @@
    "fetched": 0,
    "note": ""
   },
+  "wd:intel/External": {
+   "capped": false,
+   "fetched": 22,
+   "note": "searches: 'intern india' 22, 'intern bangalore' 0"
+  },
+  "wd:mastercard/Campus": {
+   "capped": false,
+   "fetched": 0,
+   "note": "searches: 'intern india' 0, 'intern bangalore' 0"
+  },
+  "wd:mastercard/CorporateCareers": {
+   "capped": false,
+   "fetched": 34,
+   "note": "searches: 'intern india' 34, 'intern bangalore' 0"
+  },
   "wd:salesforce/External_Career_Site": {
    "capped": true,
    "fetched": 73,
    "note": "searches: 'intern india' 60, 'intern bangalore' 13"
+  },
+  "wd:visa/Visa_Talent_Portal": {
+   "capped": false,
+   "fetched": 2,
+   "note": "searches: 'intern india' 2, 'intern bangalore' 0"
   }
  },
  "sources_seen": [
@@ -1059,7 +1070,11 @@
   "lv:palantir",
   "lv:paytm",
   "lv:spotify",
-  "wd:salesforce/External_Career_Site"
+  "wd:intel/External",
+  "wd:mastercard/Campus",
+  "wd:mastercard/CorporateCareers",
+  "wd:salesforce/External_Career_Site",
+  "wd:visa/Visa_Talent_Portal"
  ],
  "watch": {}
 }
