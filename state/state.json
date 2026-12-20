@@ -140,7 +140,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T06:27:36+00:00",
+   "last_seen": "2026-12-20T06:59:49+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -165,7 +165,7 @@
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-20T02:59:41+00:00",
-   "last_seen": "2026-12-20T06:27:36+00:00",
+   "last_seen": "2026-12-20T06:59:49+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -642,7 +642,7 @@
    "pages": {}
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -719,7 +719,7 @@
    "pages": {}
   },
   "Microsoft Engage": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -773,7 +773,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -852,7 +852,8 @@
   "2026-12-20T06:13:27+00:00",
   "2026-12-20T06:14:54+00:00",
   "2026-12-20T06:16:26+00:00",
-  "2026-12-20T06:27:36+00:00"
+  "2026-12-20T06:27:36+00:00",
+  "2026-12-20T06:59:49+00:00"
  ],
  "source_stats": {
   "ab:linear": {
