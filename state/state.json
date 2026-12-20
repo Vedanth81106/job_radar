@@ -95,7 +95,8 @@
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aaG9SdHBKRFA0cWY4TEVNZzVvTUswV3c2eHRnblI4SUY4U3Nrd2RhODFaaE5uSFR6YzU4NW5wQXpLY0YtaHRlSGtNVzFXLUY2bXJzZmR2ajJiS0lscERPam02dXRRNE50?oc=5",
    "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1dISnNydjI0MTVXdEtlcE04d1JjaGZzTVpuMmpxOVFxa1I3X1NrVTA5ZmpfYVd3QjFvdWhBUU80WmwxSFJxTnFZVkR6aUM0a0tKX0FrajVpYXRvVHgxOEZXS0YxcUFRV3Vmc1RSQ19lMC1FV2kwY2pBdG9CNFhuRUV3a0pjbHdrOERBS1hsU0dpbzlhMW9GWFZQamxfUdIB_wJBVV95cUxPeHhGTTlfT1VpR0NXSkFoblEyZkRmbUM3aVVLWGpVV1kxTE4wNXBrdklMZDdYYjUxM0xQZHdtWHVYQXNUY1IxdjJyNjdjR05RZW1ZdU1JUjllZFlMelB3OG95WUhSOTg2OGljZGMwVFpmMEkwUXI4aFdrOUx0Q2g1XzN2ejR1bnBRRGtLT01DUFNZVmNCRlNMZ1IzZXVkME9UVVdkUnBpOHEyTGM3X2k2eUEwUmtTVGdvakVmTHFfVlpsZmVvYnpXTEx5c2RBY3hVV18zN2ZROEpSbUV1bWpKZTdwMTlJZWtQTFYtWjFXcFVLckk2N1J6N214UWR5cWE0dk4zWWw2dndjTExEX0Rfdk5JS2x3eWJhQ1dxdHg5WUZ3YzlOQWFOUkNvVGp5cHpsdWpQaE5qRUVlY0JleFpFWThidmFJX2JHTTFSVVdkZXkxX2d4VFpFRFYwVlhnUG9MdUgyWXhHYWtseDNUYUFtU3pKYWxaeTR2ZHRKOEVVYw?oc=5",
    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydm8wMmlkX0tPak9FZFdodWU4QUlaWXRFRDhVSURWOUYxT1dYMkl5Tk1Jb1ZkX1BidFNRMzgxMGhFVkdwNUkwdEk1WThQV25wSDExTEs5Z2VqYXR4NjgwbzU1Y01lLWM?oc=5",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTFAzQy0zMkthYnRzR2trRElES3VrX0JTMGlZMkhKT2c4Z3d0UXk2b1lrM3FQOURmUTVEYWxuRHFBbVp3SWVLcGJ5aHY4QW9oUndqa01fbGhCZHdfb3FTYnRwaTR3MThYWkp6Ny15S2JoWVYxQQ?oc=5"
+   "https://news.google.com/rss/articles/CBMickFVX3lxTFAzQy0zMkthYnRzR2trRElES3VrX0JTMGlZMkhKT2c4Z3d0UXk2b1lrM3FQOURmUTVEYWxuRHFBbVp3SWVLcGJ5aHY4QW9oUndqa01fbGhCZHdfb3FTYnRwaTR3MThYWkp6Ny15S2JoWVYxQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRTFWcXdxNExEb2NCUkwyUGt0MGVfbmxSMlRWT1U0V21fRmUybmc3bU1aZnNTVWxhaEQ5WW5zbXpwNUZzNXAzeXNLVi1fZ2lxbDJEMFNXcUNuTm5aN2cyMW9jVHgyN0IyUzhaTw?oc=5"
   ],
   "titles": [
    {
@@ -170,7 +171,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T22:45:43+00:00",
+   "last_seen": "2026-12-20T23:17:30+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -597,7 +598,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -699,7 +700,7 @@
    "pages": {}
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -777,7 +778,7 @@
    "pages": {}
   },
   "Microsoft Codess (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -819,7 +820,7 @@
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -966,7 +967,8 @@
   "2026-12-20T21:37:25+00:00",
   "2026-12-20T21:39:57+00:00",
   "2026-12-20T22:12:43+00:00",
-  "2026-12-20T22:45:43+00:00"
+  "2026-12-20T22:45:43+00:00",
+  "2026-12-20T23:17:30+00:00"
  ],
  "source_stats": {
   "ab:linear": {
