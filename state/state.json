@@ -165,7 +165,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T19:58:51+00:00",
+   "last_seen": "2026-12-20T20:31:15+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -832,7 +832,7 @@
    "pages": {}
   },
   "Uber HackTag": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -953,7 +953,8 @@
   "2026-12-20T19:25:02+00:00",
   "2026-12-20T19:26:28+00:00",
   "2026-12-20T19:27:55+00:00",
-  "2026-12-20T19:58:51+00:00"
+  "2026-12-20T19:58:51+00:00",
+  "2026-12-20T20:31:15+00:00"
  ],
  "source_stats": {
   "ab:linear": {
