@@ -126,7 +126,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T16:17:35+00:00",
+   "last_seen": "2026-12-20T16:50:00+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -579,13 +579,13 @@
    "pages": {}
   },
   "BNY Code Divas (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Flipkart GRiD": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -901,7 +901,8 @@
   "2026-12-20T15:41:11+00:00",
   "2026-12-20T15:42:39+00:00",
   "2026-12-20T15:44:10+00:00",
-  "2026-12-20T16:17:35+00:00"
+  "2026-12-20T16:17:35+00:00",
+  "2026-12-20T16:50:00+00:00"
  ],
  "source_stats": {
   "ab:linear": {
