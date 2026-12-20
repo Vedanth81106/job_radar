@@ -141,7 +141,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T08:39:47+00:00",
+   "last_seen": "2026-12-20T09:11:01+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -166,7 +166,7 @@
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-20T02:59:41+00:00",
-   "last_seen": "2026-12-20T08:39:47+00:00",
+   "last_seen": "2026-12-20T09:11:01+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -859,7 +859,8 @@
   "2026-12-20T07:35:54+00:00",
   "2026-12-20T07:37:25+00:00",
   "2026-12-20T08:08:18+00:00",
-  "2026-12-20T08:39:47+00:00"
+  "2026-12-20T08:39:47+00:00",
+  "2026-12-20T09:11:01+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -894,8 +895,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 531,
-   "note": "'intern' form 1: 4; 'internship' form 1: 285; 'software development engineer' form 1: 211; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
+   "fetched": 530,
+   "note": "'intern' form 1: 4; 'internship' form 1: 284; 'software development engineer' form 1: 210; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
   },
   "gh:airbnb": {
    "capped": false,
