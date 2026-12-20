@@ -79,7 +79,10 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5COUlGUUpMZmdyWTRBd0Rxd2p2V25UMU1YRFdWY3ZwaFFzb1lyT2xlaFM3UVFPY0xEeFV4ei1zOXZGZEZsQnlNODJNQW5hRy03Y192aGU4aEhLYUlNaGI4ZUlYamxaLUFxM1VSX1hrTkQ?oc=5",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblFfdU5EQTBLRlNMNDNEZGtkRDVkc3A2d0NBQ3FrRzNUNXZOOVROS0NRUUhTTUdkbzRQbW1MOEVHNjQzUE1KYW5BUFZTWnhpeDZrNlZvdTBFZ1JkckVKYVJfMENNQ1NUV0hncE8yMGR0QXZZT3QwTW9FSWRrTVpleFdVcXgxOXZKelc5RnZpN29oMk1DZWx0ZE9SSUhIWGZHb2gwN2V6R0c0ZVJz?oc=5",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xVFNEc1hHZTc1WnRQczRKVHFMSW1LU2J0Rm1XcENwTU92TnZqUkxHS19wQ05BcHZmZTFCSGl5aG5NVzdsaWpvQ2NVV0pSUm5jOG1JY0VFTXFXV0s1MzlQOUN5OVdiNmtfa0lxYl93X0tMZzhKeUIxOHdNQQ?oc=5",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Udjh5RVlqZVJ1ZjktZXdiRnVxRTRRNlIySWM4YmxQRnZmallOdE43VUpPY3dzUWlzcE53TWhNY3V6WE56bUxBR1oxT0N5TThmTE1FY1FPblFCalZGdDFRcTlFXzltSUs5aEhhaVROaw?oc=5"
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Udjh5RVlqZVJ1ZjktZXdiRnVxRTRRNlIySWM4YmxQRnZmallOdE43VUpPY3dzUWlzcE53TWhNY3V6WE56bUxBR1oxT0N5TThmTE1FY1FPblFCalZGdDFRcTlFXzltSUs5aEhhaVROaw?oc=5",
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE04T21PbUVhUm15elQ5eHVJNXQ3NmNBamhTcmpPUkZLcnduUGwySHpOdFRFTUU4cmh1eWl1UkZpRV9jak9uckR1SUdSWlZDQ2pSbGVBQWlUTGVMYk93LTFXSktEUkZaYWYzejhpTW9vNy1wdw?oc=5",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xSFgzRTVqMWMta1JXbHNUMndCWFBRb09wTFJUb2JPOEZ1X3FMUkNyd0EzclpuUEQyUXRhbVFyME4ta1hVbVh3cGRaN3VaZ0Q0RUJKQXR6ejFITVhwM3FqeWU5MlY0SVJlRTRsLUxoYw?oc=5",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wZ3FPM1ZSRVQ5S2E0NG90YVdWLVB4WWpwU0VFUnlzamtqMXNvaHV0NW1heVdlVlVuOUJZQ2RYbnpFc3R5SldPQ1gwWTVieW50YlIzWUJUM0REeG1sVVRMZE9WQnI3R2hMR0tzMXB3TXBtb2s?oc=5"
   ],
   "titles": []
  },
@@ -133,7 +136,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T11:25:38+00:00",
+   "last_seen": "2026-12-20T12:00:24+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -158,7 +161,7 @@
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
    "last_checked": "2026-12-20T02:59:41+00:00",
-   "last_seen": "2026-12-20T11:25:38+00:00",
+   "last_seen": "2026-12-20T12:00:24+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -524,7 +527,7 @@
    "pages": {}
   },
   "Adobe University Hackathon": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -652,7 +655,8 @@
    "init": true,
    "news_seen": [
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BdUR1REt1S1ZrWlhwOHI1SzN2eHBOM2Y5aDRsYTlUV3A2NzZRU3NVVERJXzAwdlJYeWxRUzNaYXVyQk4wQV9oSmR3bHgxWWpqMXNtQXNQbDdnSTRzRFY3b0FBLTRYcm9YRUhtZ2ZMWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE55WHByQ1kxanBoNkdJbTR5cTBJVlNQdDlKSzVYMGxBLWNGNTlva3o2Rk9iZVRnc2xPNl9ZN0RuNlBtMWZ6VDNoOEdPOTB3SEFWWnNZNGI2blQwdlFhbmpfdUR0ZUlXREl6RV9pZWdpVVAwR1hadVdRYg?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE55WHByQ1kxanBoNkdJbTR5cTBJVlNQdDlKSzVYMGxBLWNGNTlva3o2Rk9iZVRnc2xPNl9ZN0RuNlBtMWZ6VDNoOEdPOTB3SEFWWnNZNGI2blQwdlFhbmpfdUR0ZUlXREl6RV9pZWdpVVAwR1hadVdRYg?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQWU2a1Mtdzl3LW1XaTQwajRGS2hqWFVRSmFYR001SG5ad3B3aVE1b3NqTnkyWkNvNmVJYm9HYzVxdlJtazdwVlVDME9qQVgxWWYtd0poTU1nSzV4TWlPd2tIZ0lQQnF5aVN4RGk0WFctZnFCNi1nRGJqZUhGZnNVZVFwN0E5MU80VHg0bTdjbXpaQQ?oc=5"
    ],
    "pages": {}
   },
@@ -695,7 +699,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -739,7 +743,7 @@
    "pages": {}
   },
   "Netflix internships": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -862,7 +866,11 @@
   "2026-12-20T09:48:34+00:00",
   "2026-12-20T10:21:22+00:00",
   "2026-12-20T10:53:31+00:00",
-  "2026-12-20T11:25:38+00:00"
+  "2026-12-20T11:25:38+00:00",
+  "2026-12-20T11:56:02+00:00",
+  "2026-12-20T11:57:30+00:00",
+  "2026-12-20T11:58:57+00:00",
+  "2026-12-20T12:00:24+00:00"
  ],
  "source_stats": {
   "ab:linear": {
