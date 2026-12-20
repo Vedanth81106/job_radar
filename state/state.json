@@ -19,7 +19,7 @@
  },
  "discovery": {
   "count": 0,
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmtCd1F2TlVfRktIU3dVTWdQa3VBdU5qMjB1YWZJdzE3SjNpYkZvM0xDd002RkNiOFhycExELWRfTGFqYUo2NDA5QWozWlUxRy1zclVmRjVxOXNpT0xCRkQ0S0VKQnBNQm5lOTRjbXJzVEZnZWlqN0s3a1dNOE4wc0xkYnlSQ0hWQTcwTjNwbmpUdmUycWRJejRaOE9HNlV2X0toamMxOUdWWDZ1bm9Ea2RRWERSN1U?oc=5",
@@ -113,7 +113,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-19T23:18:34+00:00",
+   "last_seen": "2026-12-19T23:50:48+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -136,7 +136,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415",
-   "last_seen": "2026-12-19T23:18:34+00:00",
+   "last_seen": "2026-12-19T23:50:48+00:00",
    "location": "Hyderabad, Telangana, India",
    "posted": "2026-12-18T17:58:00+00:00",
    "posted_kind": "listed",
@@ -796,7 +796,8 @@
   "2026-12-19T22:10:23+00:00",
   "2026-12-19T22:13:39+00:00",
   "2026-12-19T22:46:54+00:00",
-  "2026-12-19T23:18:34+00:00"
+  "2026-12-19T23:18:34+00:00",
+  "2026-12-19T23:50:48+00:00"
  ],
  "source_stats": {
   "ab:linear": {
