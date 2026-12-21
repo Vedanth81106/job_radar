@@ -196,7 +196,7 @@
    "elite": false,
    "first_seen": "2026-12-21T05:42:19+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
-   "last_seen": "2026-12-21T05:59:06+00:00",
+   "last_seen": "2026-12-21T06:30:43+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-21T00:00:00+00:00",
    "posted_kind": "listed",
@@ -737,7 +737,7 @@
    "pages": {}
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -890,7 +890,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -1030,7 +1030,8 @@
   "2026-12-21T05:42:19+00:00",
   "2026-12-21T05:43:46+00:00",
   "2026-12-21T05:45:16+00:00",
-  "2026-12-21T05:59:06+00:00"
+  "2026-12-21T05:59:06+00:00",
+  "2026-12-21T06:30:43+00:00"
  ],
  "source_stats": {
   "ab:linear": {
