@@ -129,7 +129,7 @@ themuse:
 # They are slow full-page crawls, so they only run in FULL scans (never the fast lane).
 internshala:
   enabled: true
-  every_hours: 1        # it is a light listing fetch, once an hour is plenty
+  every_hours: 6        # no proxy involved: 4 runs/day is cheap
   query: ""             # free-text search, e.g. "backend"
   category: "Software Development"
   location: ""          # city, e.g. Bangalore; empty = all
@@ -138,16 +138,18 @@ internshala:
   pages: 1
 indeed:
   enabled: true
-  every_hours: 12       # Scrapy crawl: keep it rare to protect the ScrapeOps free quota
-  max_requests: 120     # hard page cap per crawl (CLOSESPIDER_PAGECOUNT)
+  every_hours: 24       # Scrapy crawl through the proxy: daily keeps the free quota safe
+  max_requests: 10      # hard page cap per crawl (CLOSESPIDER_PAGECOUNT)
+  monthly_budget: 300   # requests/month this source may spend from the shared ScrapeOps quota
   spider: indeed_search   # indeed_search = summary cards; indeed_jobs = full descriptions (slower)
   keywords: "backend intern|devops intern|java intern"
   locations: "Remote|India"
   max_items: 100
 wellfound:
   enabled: true
-  every_hours: 12       # Scrapy crawl: same quota protection
-  max_requests: 80
+  every_hours: 24
+  max_requests: 15
+  monthly_budget: 450
   keyword: "software engineer intern"
   location: united-states   # URL slug wellfound uses, e.g. united-states or remote
   max_items: 100

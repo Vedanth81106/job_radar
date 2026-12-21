@@ -11,6 +11,7 @@ rest of the pipeline (filters, scoring, dedup, alerts) works unchanged.
 """
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -28,14 +29,39 @@ def _missing(what, err):
                      "install requirements-extras.txt and keep the cloned folder in the repo")
 
 
-def _run_scrapy(project_dir, args, timeout=600):
-    """Run `scrapy <args>` inside a vendored project and return its JSON output list."""
+USAGE_PATH = ROOT / "state" / "extra_usage.json"  # proxy requests spent this month, per source
+
+
+def _usage():
+    try:
+        return json.loads(USAGE_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def _record_usage(name, used):
+    month = datetime.now(timezone.utc).strftime("%Y-%m")
+    u = {k: v for k, v in _usage().items() if k >= month}  # drop old months
+    u.setdefault(month, {})
+    u[month][name] = int(u[month].get(name, 0)) + int(used)
+    try:
+        USAGE_PATH.parent.mkdir(exist_ok=True)
+        USAGE_PATH.write_text(json.dumps(u, indent=1, sort_keys=True), encoding="utf-8")
+    except OSError:
+        pass
+
+
+def _run_scrapy(project_dir, args, source, max_requests, timeout=600):
+    """Run `scrapy <args>` inside a vendored project; charge the real request count
+    (from Scrapy's stats) to this month's proxy budget and return the JSON output."""
     out = Path(tempfile.mkdtemp(prefix="jr_")) / "out.json"
     cmd = [sys.executable, "-m", "scrapy", *args, "-O", str(out)]
     try:
         p = subprocess.run(cmd, cwd=str(project_dir), capture_output=True, text=True, timeout=timeout)
     except FileNotFoundError as e:
         _missing("scrapy", e)
+    m = re.search(r"downloader/request_count:\s*(\d+)", p.stderr or "")
+    _record_usage(source, int(m.group(1)) if m else max_requests)  # unknown count: charge the worst case
     if p.returncode != 0 or not out.exists():
         tail = (p.stderr or p.stdout or "").strip().splitlines()[-3:]
         raise ValueError("scrapy failed: " + " | ".join(tail)[:200])
@@ -92,7 +118,7 @@ def indeed(cfg):
             "-a", f"locations={cfg.get('locations') or 'California'}",
             "-s", f"SCRAPEOPS_API_KEY={key}",
             "-s", f"CLOSESPIDER_PAGECOUNT={int(cfg.get('max_requests', 120))}"]
-    rows = _run_scrapy(proj, args, timeout=int(cfg.get("timeout", 600)))
+    rows = _run_scrapy(proj, args, "indeed", int(cfg.get("max_requests", 120)), timeout=int(cfg.get("timeout", 600)))
     out = []
     for r in rows[: int(cfg.get("max_items", 100))]:
         jk = r.get("jobkey")
@@ -122,7 +148,7 @@ def wellfound(cfg):
             "-a", f"location={cfg.get('location') or 'united-states'}",
             "-s", f"SCRAPEOPS_API_KEY={key}",
             "-s", f"CLOSESPIDER_PAGECOUNT={int(cfg.get('max_requests', 80))}"]
-    rows = _run_scrapy(proj, args, timeout=int(cfg.get("timeout", 600)))
+    rows = _run_scrapy(proj, args, "wellfound", int(cfg.get("max_requests", 80)), timeout=int(cfg.get("timeout", 600)))
     out = []
     for r in rows[: int(cfg.get("max_items", 100))]:
         url = r.get("Jobcard page link")
@@ -160,6 +186,12 @@ def _due(name, cfg):
     except Exception:
         runs = {}
     now = datetime.now(timezone.utc)
+    budget = int(cfg.get("monthly_budget", 0) or 0)  # shared ScrapeOps quota is split per source in config
+    if budget:
+        spent = int((_usage().get(now.strftime("%Y-%m")) or {}).get(name, 0))
+        if spent + int(cfg.get("max_requests", 0) or 0) > budget:
+            print(f"[{name}] skipped: monthly proxy budget nearly used ({spent}/{budget})")
+            return False
     last = runs.get(name)
     if last:
         try:
