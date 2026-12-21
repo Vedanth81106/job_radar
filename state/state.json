@@ -12,6 +12,11 @@
   "hpe|phdresearchinternairesearchlab": "2026-12-19T19:55:37+00:00",
   "microntechnology|automationintern": "2026-12-21T10:54:20+00:00",
   "microsoft|appliedsciencesintern": "2026-12-19T19:55:37+00:00",
+  "palantir|forwarddeployedsoftwareengineerinternshipcommercial": "2026-12-21T21:12:07+00:00",
+  "palantir|forwarddeployedsoftwareengineerinternshipukgovernment": "2026-12-21T21:12:07+00:00",
+  "palantir|softwareengineerinternshipinfrastructure": "2026-12-21T21:12:07+00:00",
+  "palantir|softwareengineerinternshipproductioninfrastructure": "2026-12-21T21:12:07+00:00",
+  "palantir|softwareengineerinternshipqueryengines": "2026-12-21T21:12:07+00:00",
   "paypal|datascienceintern": "2026-12-20T15:44:10+00:00",
   "paypal|softwareengineerintern": "2026-12-19T19:55:37+00:00",
   "philips|apprenticesoftwareintern": "2026-12-21T18:41:20+00:00",
@@ -117,7 +122,9 @@
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWmp6Z0hRZ0NHTElXTnpZTXRWd3hTQzBta3dzeFRPazJKRDFVR09vbmpKNGpGclFodUp1M3NxWEIwX2Z2aGJ1M2hoVm4zaWZMQlhubnl5ME1ZMmx4d2ZWaUI4NHdNYS1vdE9uOEE1eUN4QlR6Q05MOGVBZXNQaDBJS3o2OFR3cGVuWWs4UEF1SlhyUk1UZm1POWViZjJUZTh6aUd6aXBveEFHVGRmMDJBXzR3?oc=5",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHJobW13dnp6eGRFU2VNelJZLXV2X18tdEtvRWRnM3ZxeVhmX0VmSDRPQ0dCcTh5YW1UbkJUUk9DR204c2RIRjNEOGFmVWw2LUJiRjZSYlJTS2ExMkc3blZoQUdQcTg1UFVNVmc4TVFSQjl4eWd5TklKeml2bVlpTzZRa1hGYkxzeHBKbUFNZXN4NXdhX1BIaklqb2dpXzBIakI2cFZ2WkljYWx6OGRpZG5teS0?oc=5",
    "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSTYzekZyN1U3UkJYOERwendVRURadUdtZkhCNG8tekZBdjc5QXd0d0xsaUE0elJkWWhjU2JSLXZyOFAyTVdCSk9rTGlZcGFneDlIRWZNOGNCLXZlV3pldnB2SExkbUtFMmI5YXp3QlNBc2V1VDdhbUw4blRSdUE0NWJJQzJKcENCZHpKa0hzY0JodUNvV3FkWVM4bHBySUg5dG1ZQ1IzTGhhenp2TndYWXByaE9SMV9hcjdZNUk0SmVEZXVSbFZpTEVmWUZlMkZsQ1ZDbWl5bzA5QURTTlFKNWhfNWczU2N4VjU0MUJ6dGpJQllILXAxOHc1YnBvaVhLLU0yeGVRR1FMMmxJU2fSAZMCQVVfeXFMUDFKMGhxeExtYlN2akRmaGxDamt2c1lKeUNaVWd3UXRpR1lWbFBYYllZakVhU2wyOWdNcTROQkhaYnRBRGoxdUhvbHR6TEVhS0V2WjBmY0k3QTVMcnllVWt4ZzJSTXdvT3Y2a3NPaWUyT0pxT0xLOFBzYVBCaGlxRUtmRjE4VGIzZ0hyYnZtNFBTeHJyVzV1cTJqVzRpOW14cUZFcnlOYVVpS0J3Xzl6b1p5UlZLcnI5RFZvNUdIc3ZiS0hXZHoyZkN1MUp5ZXJma2tEbG1Obk9wMUMyMTk3RUpmSnlEMU5iR09rQ1ZFOTVFQjZ3dVdlV2xmcnBnc3k3d2dla1Jad2QxajZ6ZzY4V1ZDS28?oc=5",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOVm9UaHdkSTJKMkJEaDllUnllb3owZ0JuWGVrekZ4QVlmYXY5ZmpkNTNRcnFqdnYtWU0wdVFfbFBmTVppbTVlQkEwcmhRX3FYMzdkYnV6MUFVSExHRmh6T0g5bVpoUWxrcU5j?oc=5"
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOVm9UaHdkSTJKMkJEaDllUnllb3owZ0JuWGVrekZ4QVlmYXY5ZmpkNTNRcnFqdnYtWU0wdVFfbFBmTVppbTVlQkEwcmhRX3FYMzdkYnV6MUFVSExHRmh6T0g5bVpoUWxrcU5j?oc=5",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWXlhN0R3UHo4cUJuU3BDWGJ5UklIUVZ3VFlTbm1KUFl3c1o4WE5JSlVLcUNxVjM1RW0wb2hIN20xb19DTEtTYm5CR1BWOU1OWXB4MjFqcDVNNUZST19oQlVOcjZVS2paZVB2Nk5HczNTQkF1cnVNUGt5YzN0S25ral80VTRzNm13ckM1TDRwV0FMQmJtWnl6bEVsazhpSmVxZDhOSl9tNm91OFpNckJuZzRDbEgxdw?oc=5",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3dEeVF3dHM5NEVkY3ZzSTQzZXdRZGdBeUhZVExBTnNkWWdEekZ4YWZXcnFMT09TdG5PTEZEN0RFaFVNUWRCcE5oZlo1LXBVeU5iLWhSYmJPSzhQcENkdUZtbVpvOWtrQkdBeGQtUGplTXk3RklmV2taVkJxOXZaYQ?oc=5"
   ],
   "titles": [
    {
@@ -148,35 +155,39 @@
  },
  "failures": {
   "atlassian": {
-   "count": 16,
+   "count": 19,
    "error": "ValueError: no listings (feed address changed?)"
   },
+  "linkedin": {
+   "count": 4,
+   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+  },
   "wd:adobe/external_experienced": {
-   "count": 8,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 16,
+   "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:gevernova/Vernova_ExternalSite": {
-   "count": 4,
+   "count": 7,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevern"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 16,
+   "count": 19,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 14,
+   "count": 1,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 8,
+   "count": 11,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 8,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:micron/External": {
@@ -184,19 +195,23 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/Ex"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 8,
+   "count": 11,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 8,
+   "count": 11,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
+  "wd:philips/jobs-and-careers": {
+   "count": 3,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/"
+  },
   "wd:visa/Visa": {
-   "count": 8,
+   "count": 11,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
   },
   "wd:visa/Visa_Talent_Portal": {
-   "count": 7,
+   "count": 2,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
   }
  },
@@ -212,7 +227,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-21T20:21:30+00:00",
+   "last_seen": "2026-12-21T21:33:07+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -234,7 +249,7 @@
    "elite": false,
    "first_seen": "2026-12-21T09:19:13+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -256,7 +271,7 @@
    "elite": false,
    "first_seen": "2026-12-21T09:19:13+00:00",
    "id": "gh:cloudsek:6251277004",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T03:17:41-05:00",
    "posted_kind": "updated",
@@ -400,7 +415,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -423,7 +438,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -446,7 +461,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "posted_kind": "posted",
@@ -469,7 +484,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "posted_kind": "posted",
@@ -492,7 +507,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Hyderabad, Telang\u0101na, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -515,7 +530,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "posted_kind": "posted",
@@ -538,7 +553,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/155175",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bangalore, India",
    "posted": "2026-08-06",
    "posted_kind": "posted",
@@ -561,7 +576,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "posted_kind": "posted",
@@ -608,7 +623,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -631,7 +646,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -654,7 +669,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -677,7 +692,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-11-11",
    "posted_kind": "posted",
@@ -700,7 +715,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T21:30:07+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -714,6 +729,182 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174",
    "verifiable": true,
    "watch": "Google"
+  },
+  "lv:palantir:26e23f5d-083b-45aa-b223-1a6e43d960bf": {
+   "baseline": false,
+   "company": "Palantir",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T21:12:07+00:00",
+   "id": "lv:palantir:26e23f5d-083b-45aa-b223-1a6e43d960bf",
+   "last_seen": "2026-12-21T21:30:07+00:00",
+   "location": "London, United Kingdom",
+   "posted": "2021-07-01T22:17:59+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "lv:palantir",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Forward Deployed Software Engineer, Internship - UK Government",
+   "url": "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf",
+   "verifiable": true,
+   "watch": ""
+  },
+  "lv:palantir:2ad0ab10-34c3-410d-883b-8052864a95cd": {
+   "baseline": false,
+   "company": "Palantir",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T21:12:07+00:00",
+   "id": "lv:palantir:2ad0ab10-34c3-410d-883b-8052864a95cd",
+   "last_seen": "2026-12-21T21:30:07+00:00",
+   "location": "Seoul, South Korea",
+   "posted": "2026-08-10T13:49:27+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "lv:palantir",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Forward Deployed Software Engineer, Internship - Commercial",
+   "url": "https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd",
+   "verifiable": true,
+   "watch": ""
+  },
+  "lv:palantir:373367a9-3160-49d8-b7af-2efec062fad1": {
+   "baseline": false,
+   "company": "Palantir",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T21:12:07+00:00",
+   "id": "lv:palantir:373367a9-3160-49d8-b7af-2efec062fad1",
+   "last_seen": "2026-12-21T21:30:07+00:00",
+   "location": "Seattle, WA",
+   "posted": "2025-06-26T20:05:13+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "lv:palantir",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer, Internship - Production Infrastructure",
+   "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+   "verifiable": true,
+   "watch": ""
+  },
+  "lv:palantir:37964982-9b4c-471e-a1d8-fb8f45d7f116": {
+   "baseline": false,
+   "company": "Palantir",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T21:12:07+00:00",
+   "id": "lv:palantir:37964982-9b4c-471e-a1d8-fb8f45d7f116",
+   "last_seen": "2026-12-21T21:30:07+00:00",
+   "location": "New York, NY",
+   "posted": "2025-06-26T20:04:34+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "lv:palantir",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer, Internship - Production Infrastructure",
+   "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+   "verifiable": true,
+   "watch": ""
+  },
+  "lv:palantir:3ab9e715-1ea9-4c6c-ad50-7340eac14e86": {
+   "baseline": false,
+   "company": "Palantir",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T21:12:07+00:00",
+   "id": "lv:palantir:3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+   "last_seen": "2026-12-21T21:30:07+00:00",
+   "location": "Washington, D.C.",
+   "posted": "2025-08-19T09:41:27+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "lv:palantir",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer, Internship - Production Infrastructure",
+   "url": "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+   "verifiable": true,
+   "watch": ""
+  },
+  "lv:palantir:3e59369e-1392-42f2-8d03-86648e87e963": {
+   "baseline": false,
+   "company": "Palantir",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T21:12:07+00:00",
+   "id": "lv:palantir:3e59369e-1392-42f2-8d03-86648e87e963",
+   "last_seen": "2026-12-21T21:30:07+00:00",
+   "location": "London, United Kingdom",
+   "posted": "2026-10-19T23:50:13+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "lv:palantir",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer, Internship - Query Engines",
+   "url": "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963",
+   "verifiable": true,
+   "watch": ""
+  },
+  "lv:palantir:da774f81-c98c-4dcf-9b9c-949fd7d90a13": {
+   "baseline": false,
+   "company": "Palantir",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T21:12:07+00:00",
+   "id": "lv:palantir:da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+   "last_seen": "2026-12-21T21:30:07+00:00",
+   "location": "New York, NY",
+   "posted": "2026-10-19T23:47:38+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 5,
+   "src": "lv:palantir",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer, Internship - Query Engines",
+   "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+   "verifiable": true,
+   "watch": ""
+  },
+  "lv:palantir:fd3603a9-7016-45c6-9c8d-04c9279ab85e": {
+   "baseline": false,
+   "company": "Palantir",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T21:12:07+00:00",
+   "id": "lv:palantir:fd3603a9-7016-45c6-9c8d-04c9279ab85e",
+   "last_seen": "2026-12-21T21:30:07+00:00",
+   "location": "London, United Kingdom",
+   "posted": "2025-06-26T15:15:08+00:00",
+   "posted_kind": "posted",
+   "reason": "",
+   "score": 6,
+   "src": "lv:palantir",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Software Engineer, Internship - Infrastructure",
+   "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e",
+   "verifiable": true,
+   "watch": ""
   },
   "wd:paypal:jobs:/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639": {
    "alerted_at": "2026-12-20T15:44:10+00:00",
@@ -1084,6 +1275,8 @@
   }
  },
  "rejected": {
+  "am:10571718": "2026-12-21T21:12:07+00:00",
+  "am:10571720": "2026-12-21T21:12:07+00:00",
   "am:10627610": "2026-12-19T19:55:37+00:00",
   "gh:rubrik:8166537": "2026-12-19T19:55:37+00:00",
   "id:https://interndoor.com/jobs/yash-technologies-trainee-net-core-job-4494385468": "2026-12-19T19:55:37+00:00",
@@ -1237,27 +1430,41 @@
   "2026-12-21T19:41:43+00:00",
   "2026-12-21T19:43:13+00:00",
   "2026-12-21T19:49:48+00:00",
-  "2026-12-21T20:21:30+00:00"
+  "2026-12-21T21:12:07+00:00",
+  "2026-12-21T21:13:37+00:00",
+  "2026-12-21T21:15:07+00:00",
+  "2026-12-21T21:16:37+00:00",
+  "2026-12-21T21:18:07+00:00",
+  "2026-12-21T21:19:37+00:00",
+  "2026-12-21T21:21:07+00:00",
+  "2026-12-21T21:22:37+00:00",
+  "2026-12-21T21:24:07+00:00",
+  "2026-12-21T21:25:37+00:00",
+  "2026-12-21T21:27:07+00:00",
+  "2026-12-21T21:28:37+00:00",
+  "2026-12-21T21:30:07+00:00",
+  "2026-12-21T21:31:37+00:00",
+  "2026-12-21T21:33:07+00:00"
  ],
  "source_stats": {
   "ab:linear": {
    "capped": false,
-   "fetched": 32,
+   "fetched": 33,
    "note": ""
   },
   "ab:notion": {
    "capped": false,
-   "fetched": 172,
+   "fetched": 174,
    "note": ""
   },
   "ab:openai": {
    "capped": false,
-   "fetched": 898,
+   "fetched": 896,
    "note": ""
   },
   "ab:ramp": {
    "capped": false,
-   "fetched": 183,
+   "fetched": 181,
    "note": ""
   },
   "ab:replit": {
@@ -1272,32 +1479,32 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 540,
-   "note": "'intern' form 1: 4; 'internship' form 1: 290; 'software development engineer' form 1: 219; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 66"
+   "fetched": 377,
+   "note": "'intern' form 1: 4; 'internship' form 1: 290; 'software development engineer' form 1: 219; 'SDE' form 1: 100; 'devops engineer intern' form 4: 2; 'applied scientist' form 1: 66"
   },
   "gh:airbnb": {
    "capped": false,
-   "fetched": 192,
+   "fetched": 193,
    "note": ""
   },
   "gh:anthropic": {
    "capped": false,
-   "fetched": 720,
+   "fetched": 725,
    "note": ""
   },
   "gh:asana": {
    "capped": false,
-   "fetched": 116,
+   "fetched": 117,
    "note": ""
   },
   "gh:carta": {
    "capped": false,
-   "fetched": 61,
+   "fetched": 62,
    "note": ""
   },
   "gh:cloudflare": {
    "capped": false,
-   "fetched": 559,
+   "fetched": 557,
    "note": ""
   },
   "gh:cloudsek": {
@@ -1307,17 +1514,17 @@
   },
   "gh:coinbase": {
    "capped": false,
-   "fetched": 221,
+   "fetched": 220,
    "note": ""
   },
   "gh:databricks": {
    "capped": false,
-   "fetched": 733,
+   "fetched": 730,
    "note": ""
   },
   "gh:datadog": {
    "capped": false,
-   "fetched": 393,
+   "fetched": 390,
    "note": ""
   },
   "gh:discord": {
@@ -1337,7 +1544,7 @@
   },
   "gh:elastic": {
    "capped": false,
-   "fetched": 320,
+   "fetched": 322,
    "note": ""
   },
   "gh:figma": {
@@ -1347,37 +1554,37 @@
   },
   "gh:gitlab": {
    "capped": false,
-   "fetched": 230,
+   "fetched": 229,
    "note": ""
   },
   "gh:lyft": {
    "capped": false,
-   "fetched": 140,
+   "fetched": 141,
    "note": ""
   },
   "gh:mongodb": {
    "capped": false,
-   "fetched": 454,
+   "fetched": 453,
    "note": ""
   },
   "gh:okta": {
    "capped": false,
-   "fetched": 334,
+   "fetched": 336,
    "note": ""
   },
   "gh:pinterest": {
    "capped": false,
-   "fetched": 126,
+   "fetched": 127,
    "note": ""
   },
   "gh:reddit": {
    "capped": false,
-   "fetched": 176,
+   "fetched": 174,
    "note": ""
   },
   "gh:robinhood": {
    "capped": false,
-   "fetched": 213,
+   "fetched": 214,
    "note": ""
   },
   "gh:rubrik": {
@@ -1392,7 +1599,7 @@
   },
   "gh:scaleai": {
    "capped": false,
-   "fetched": 151,
+   "fetched": 150,
    "note": ""
   },
   "gh:stripe": {
@@ -1402,7 +1609,7 @@
   },
   "gh:twilio": {
    "capped": false,
-   "fetched": 103,
+   "fetched": 106,
    "note": ""
   },
   "gh:vercel": {
@@ -1415,6 +1622,11 @@
    "fetched": 0,
    "note": ""
   },
+  "indeed": {
+   "capped": false,
+   "fetched": 0,
+   "note": ""
+  },
   "interndoor": {
    "capped": false,
    "fetched": 50,
@@ -1423,6 +1635,11 @@
   "internscan": {
    "capped": false,
    "fetched": 20,
+   "note": ""
+  },
+  "internshala": {
+   "capped": false,
+   "fetched": 0,
    "note": ""
   },
   "lv:cred": {
@@ -1442,7 +1659,7 @@
   },
   "lv:paytm": {
    "capped": false,
-   "fetched": 187,
+   "fetched": 188,
    "note": ""
   },
   "lv:spotify": {
@@ -1454,6 +1671,11 @@
    "capped": true,
    "fetched": 73,
    "note": "searches: 'intern india' 60, 'intern bangalore' 13"
+  },
+  "wellfound": {
+   "capped": false,
+   "fetched": 0,
+   "note": ""
   }
  },
  "sources_seen": [
@@ -1492,8 +1714,11 @@
   "gh:twilio",
   "gh:vercel",
   "gh:webflow",
+  "indeed",
   "interndoor",
   "internscan",
+  "internshala",
+  "linkedin",
   "lv:cred",
   "lv:meesho",
   "lv:palantir",
@@ -1503,11 +1728,13 @@
   "wd:intel/External",
   "wd:mastercard/Campus",
   "wd:mastercard/CorporateCareers",
+  "wd:micron/External",
   "wd:nvidia/NVIDIAExternalCareerSite",
   "wd:paypal/jobs",
   "wd:salesforce/External_Career_Site",
   "wd:visa/Visa",
-  "wd:visa/Visa_Talent_Portal"
+  "wd:visa/Visa_Talent_Portal",
+  "wellfound"
  ],
  "watch": {}
 }
