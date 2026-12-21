@@ -48,3 +48,15 @@ python agent.py digest
 - Google, Microsoft and Amazon use custom portals with no public API. Use `watch_urls` and the
   career site's own email alerts for those.
 - Wrong company slugs are harmless and are listed under "Source problems" in the digest.
+
+## Credits
+
+This project builds on other people's work. Thank you:
+
+- **Job Radar** - the original project this repo was cloned from: [AJ-design19/Job_Radar](https://github.com/AJ-design19/Job_Radar)
+- **Indeed Scrapy spider** - [python-scrapy-playbook/indeed-python-scrapy-scraper](https://github.com/python-scrapy-playbook/indeed-python-scrapy-scraper) (by ScrapeOps, from their [Python Scrapy playbook](https://scrapeops.io/python-scrapy-playbook/))
+- **Internshala scraper** - [omkarcloud/internshala-scraper](https://github.com/omkarcloud/internshala-scraper), MIT License, Copyright (c) 2026 Chetan Jain
+- **Wellfound scraper** - [midhun-m-i/wellfound-jobs-scraper](https://github.com/midhun-m-i/wellfound-jobs-scraper), MIT License, Copyright (c) 2024 Midhun M I
+- **ScrapeOps Proxy** - the proxy service Indeed/Wellfound scraping runs through: [scrapeops.io](https://scrapeops.io/)
+
+The three scrapers live in `vendors/` with their original LICENSE files kept intact. Their code was only lightly patched (search parameters made configurable); the scraping logic is theirs.
