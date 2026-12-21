@@ -59,4 +59,4 @@ This project builds on other people's work. Thank you:
 - **Wellfound scraper** - [midhun-m-i/wellfound-jobs-scraper](https://github.com/midhun-m-i/wellfound-jobs-scraper), MIT License, Copyright (c) 2024 Midhun M I
 - **ScrapeOps Proxy** - the proxy service Indeed/Wellfound scraping runs through: [scrapeops.io](https://scrapeops.io/)
 
-The three scrapers live in `vendors/` with their original LICENSE files kept intact. Their code was only lightly patched (search parameters made configurable); the scraping logic is theirs.
+The three scrapers live in `vendors/` with their original LICENSE files kept intact.
