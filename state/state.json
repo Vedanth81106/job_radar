@@ -19,8 +19,8 @@
   "walmartglobaltech|indgradinternnoworkexperience": "2026-12-19T19:55:37+00:00"
  },
  "discovery": {
-  "count": 1,
-  "day": "2026-12-20",
+  "count": 0,
+  "day": "2026-12-21",
   "init": true,
   "seen": [
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmtCd1F2TlVfRktIU3dVTWdQa3VBdU5qMjB1YWZJdzE3SjNpYkZvM0xDd002RkNiOFhycExELWRfTGFqYUo2NDA5QWozWlUxRy1zclVmRjVxOXNpT0xCRkQ0S0VKQnBNQm5lOTRjbXJzVEZnZWlqN0s3a1dNOE4wc0xkYnlSQ0hWQTcwTjNwbmpUdmUycWRJejRaOE9HNlV2X0toamMxOUdWWDZ1bm9Ea2RRWERSN1U?oc=5",
@@ -171,7 +171,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-20T23:17:30+00:00",
+   "last_seen": "2026-12-20T23:54:55+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -598,7 +598,7 @@
    "pages": {}
   },
   "Amazon WoW (women)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -820,7 +820,7 @@
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -868,7 +868,7 @@
    "pages": {}
   },
   "WiSE@TI Hackathon (women, Texas Instruments)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -968,7 +968,11 @@
   "2026-12-20T21:39:57+00:00",
   "2026-12-20T22:12:43+00:00",
   "2026-12-20T22:45:43+00:00",
-  "2026-12-20T23:17:30+00:00"
+  "2026-12-20T23:17:30+00:00",
+  "2026-12-20T23:46:34+00:00",
+  "2026-12-20T23:48:00+00:00",
+  "2026-12-20T23:49:25+00:00",
+  "2026-12-20T23:54:55+00:00"
  ],
  "source_stats": {
   "ab:linear": {
