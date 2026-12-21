@@ -19,7 +19,7 @@ from collectors import (check_url, collect_all, greenhouse_detail, interndoor_de
 from notify import (alert_email, digest_email, digest_push_text, push, send_email, send_telegram,
                     send_whatsapp, telegram_job_text, digest_markdown, program_email,
                     program_push_text, fmt_dt, opportunities_markdown)
-from scoring import (heuristic_score, is_elite, llm_enrich, passes_batch, passes_filters, passes_pay,
+from scoring import (heuristic_score, is_elite, llm_enrich, passes_batch, passes_filters, passes_pay, skill_matches,
                      passes_remote, passes_title_rules, is_offtrack, watch_name)
 
 ROOT = Path(__file__).parent
@@ -202,7 +202,9 @@ def scan(cfg, state, news=True, light=False):
         pd = posted_dt(j.get("posted"))
         fresh = not (j.get("old") or (pd and now() - pd > timedelta(days=acfg.get("max_age_days", 14))))  # old: report only
         off = is_offtrack(j, profile)  # support / QA / embedded: still listed, but a big name alone does not trigger an alert
-        if status == "open" and (score >= acfg["instant_min_score"] or (wn and not off)) and not baseline and not already and fresh:
+        skill_hit = skill_matches(j, profile) >= int(acfg.get("skill_match_instant", 3) or 99)
+        if status == "open" and (score >= acfg["instant_min_score"] or (wn and not off) or (skill_hit and not off)) \
+                and not baseline and not already and fresh:
             new_jobs.append(rec)
 
     # a job that vanished from a board that loaded fine is closed

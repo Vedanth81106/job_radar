@@ -127,6 +127,12 @@ def passes_pay(job, profile):
     return True
 
 
+def skill_matches(job, profile):
+    """How many of your skills appear in the title + description (used for scoring and the instant-alert rule)."""
+    blob = (job["title"] + " " + (job.get("desc") or "")).lower()
+    return sum(1 for k in profile.get("skills", []) if _has(blob, k))
+
+
 def heuristic_score(job, profile):
     title = job["title"].lower()
     blob = title + " " + (job.get("desc") or "").lower()
@@ -143,7 +149,7 @@ def heuristic_score(job, profile):
         s += 1
     if _loc_ok((job.get("location") or "").lower(), profile):
         s += 1
-    matched = sum(1 for k in profile.get("skills", []) if _has(blob, k))
+    matched = skill_matches(job, profile)
     if matched:
         s += 1
         if matched >= 3:  # many of your skills in one posting: strongly your profile
