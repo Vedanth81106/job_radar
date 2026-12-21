@@ -211,7 +211,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-21T17:36:36+00:00",
+   "last_seen": "2026-12-21T18:09:27+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -740,8 +740,8 @@
    "news_seen": [],
    "pages": {
     "https://wemakedevs.org/aws/winter": {
-     "hash": "911bcb45948f5a4a8c088b2962e00590",
-     "len": 13888,
+     "hash": "be84c53f786cce35c9588433b1dd11b3",
+     "len": 12778,
      "open": false,
      "years": []
     }
@@ -934,13 +934,13 @@
    "pages": {}
   },
   "LinkedIn Wintathon / CoachIn (women)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -1200,7 +1200,8 @@
   "2026-12-21T17:29:00+00:00",
   "2026-12-21T17:30:29+00:00",
   "2026-12-21T17:32:28+00:00",
-  "2026-12-21T17:36:36+00:00"
+  "2026-12-21T17:36:36+00:00",
+  "2026-12-21T18:09:27+00:00"
  ],
  "source_stats": {
   "ab:linear": {
