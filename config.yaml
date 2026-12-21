@@ -97,7 +97,7 @@ interndoor:
 # LinkedIn often blocks datacenter IPs (GitHub's runners): if "linkedin" shows under Source problems, add a
 # LINKEDIN_PROXY secret (a residential/home proxy URL) or run `python agent.py loop` from your own PC / a VPS.
 linkedin:
-  enabled: false   # LinkedIn blocks GitHub datacenter IPs; enable only with LINKEDIN_PROXY or local loop.
+  enabled: true    # If LinkedIn blocks GitHub's IPs ("Source problems"), add LINKEDIN_PROXY or run the loop locally.
   max_age_seconds: 1800
   pause_seconds: 1
   queries:
