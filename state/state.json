@@ -171,7 +171,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-21T04:09:00+00:00",
+   "last_seen": "2026-12-21T04:40:58+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -832,7 +832,7 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -984,7 +984,8 @@
   "2026-12-21T03:32:25+00:00",
   "2026-12-21T03:33:51+00:00",
   "2026-12-21T03:36:29+00:00",
-  "2026-12-21T04:09:00+00:00"
+  "2026-12-21T04:09:00+00:00",
+  "2026-12-21T04:40:58+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -1019,8 +1020,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 530,
-   "note": "'intern' form 1: 4; 'internship' form 1: 284; 'software development engineer' form 1: 210; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
+   "fetched": 533,
+   "note": "'intern' form 1: 4; 'internship' form 1: 284; 'software development engineer' form 1: 213; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
   },
   "gh:airbnb": {
    "capped": false,
