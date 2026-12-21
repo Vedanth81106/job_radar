@@ -202,7 +202,7 @@
    "elite": false,
    "first_seen": "2026-12-21T05:42:19+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
-   "last_seen": "2026-12-21T07:09:01+00:00",
+   "last_seen": "2026-12-21T07:40:19+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-21T00:00:00+00:00",
    "posted_kind": "listed",
@@ -694,13 +694,13 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
   },
   "Goldman Sachs India Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -809,7 +809,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -879,7 +879,7 @@
    "pages": {}
   },
   "The Big Code (Google)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -1041,7 +1041,8 @@
   "2026-12-21T07:03:38+00:00",
   "2026-12-21T07:05:45+00:00",
   "2026-12-21T07:07:33+00:00",
-  "2026-12-21T07:09:01+00:00"
+  "2026-12-21T07:09:01+00:00",
+  "2026-12-21T07:40:19+00:00"
  ],
  "source_stats": {
   "ab:linear": {
