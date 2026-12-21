@@ -89,7 +89,7 @@ def _wa(text):
 
 
 def send_whatsapp(text):
-    """CallMeBot (free, personal use) and/or Twilio WhatsApp. Either one, both or none."""
+    """CallMeBot (free; bot often 'full') / TextMeFlow (free 50/mo) / TextMeBot ($1/mo) / Twilio. Any, all or none."""
     text, sent = _wa(text)[:1500], False
     phone, key = os.getenv("CALLMEBOT_PHONE"), os.getenv("CALLMEBOT_APIKEY")
     if phone and key:
@@ -101,6 +101,30 @@ def send_whatsapp(text):
                 print(f"[callmebot failed] HTTP {r.status_code}")
         except Exception as e:
             print(f"[callmebot failed] {type(e).__name__}")
+    fkey = os.getenv("TEXTMEFLOW_APIKEY")
+    fphone = os.getenv("TEXTMEFLOW_PHONE") or os.getenv("WHATSAPP_TO") or os.getenv("TEXTMEBOT_PHONE") or os.getenv("CALLMEBOT_PHONE")
+    if fkey and fphone:
+        try:
+            r = requests.post("https://api.textmeflow.eu/v1/messages", timeout=30,
+                              headers={"Authorization": f"Bearer {fkey}", "Content-Type": "application/json"},
+                              json={"to": fphone, "text": text})
+            sent = sent or r.ok
+            if not r.ok:
+                print(f"[textmeflow failed] HTTP {r.status_code}: {r.text[:120]}")
+        except Exception as e:
+            print(f"[textmeflow failed] {type(e).__name__}")
+    tkey = os.getenv("TEXTMEBOT_APIKEY")
+    tphone = os.getenv("TEXTMEBOT_PHONE") or os.getenv("WHATSAPP_TO")
+    if tkey and tphone:
+        try:
+            r = requests.get("https://api.textmebot.com/send.php", timeout=30,
+                             params={"recipient": tphone, "apikey": tkey, "text": text})
+            ok = r.ok and "Success" in r.text
+            sent = sent or ok
+            if not ok:
+                print(f"[textmebot failed] HTTP {r.status_code}: {r.text[:120]}")
+        except Exception as e:
+            print(f"[textmebot failed] {type(e).__name__}")
     sid, tok, to = os.getenv("TWILIO_ACCOUNT_SID"), os.getenv("TWILIO_AUTH_TOKEN"), os.getenv("WHATSAPP_TO")
     if sid and tok and to:
         try:

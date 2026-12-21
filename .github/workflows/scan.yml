@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Vendor scraper extras (internshala / indeed / wellfound)
+        run: pip install -r requirements-extras.txt
       - name: Optional link decoder (the radar works without it)
         run: pip install googlenewsdecoder || echo "link decoder not installed, news links stay as Google links"
       - name: Run
@@ -33,6 +35,10 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          TEXTMEFLOW_APIKEY: ${{ secrets.TEXTMEFLOW_APIKEY }}
+          TEXTMEFLOW_PHONE: ${{ secrets.TEXTMEFLOW_PHONE }}
+          TEXTMEBOT_APIKEY: ${{ secrets.TEXTMEBOT_APIKEY }}
+          TEXTMEBOT_PHONE: ${{ secrets.TEXTMEBOT_PHONE }}
           TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
           TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
           WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}

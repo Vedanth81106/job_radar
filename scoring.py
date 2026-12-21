@@ -27,6 +27,25 @@ def passes_title_rules(job, profile):
     return any(_has(title, k) for k in profile["include_keywords"])
 
 
+REMOTE_WORDS = ["remote", "remotely", "worldwide", "global", "distributed", "anywhere", "work from home", "wfh"]
+
+
+def passes_remote(job, profile):
+    """Remote-only gate: title/location (and desc, when already fetched) must say remote-ish.
+
+    Unknown location AND no description = keep (cannot judge yet; detail fetch + the
+    second check in scan() re-judges once the description is in). Hybrid/onsite city
+    strings with no remote word anywhere are dropped.
+    """
+    if not profile.get("remote_only"):
+        return True
+    loc = (job.get("location") or "").lower()
+    blob = " ".join([job["title"].lower(), loc, (job.get("desc") or "")[:1500].lower()])
+    if any(_has(blob, w) for w in REMOTE_WORDS):
+        return True
+    return not loc and not job.get("desc")
+
+
 def passes_filters(job, profile):
     """Cheap title + location checks (no network)."""
     title = job["title"].lower()
@@ -38,7 +57,9 @@ def passes_filters(job, profile):
         text = title + (" " + (job.get("desc") or "")[:400].lower() if job.get("role_from_desc") else "")
         if not any(_has(text, k) for k in profile["role_keywords"]):
             return False
-    return _loc_ok((job.get("location") or "").lower(), profile)
+    if not _loc_ok((job.get("location") or "").lower(), profile):
+        return False
+    return passes_remote(job, profile)
 
 
 def batch_years(text):
@@ -94,6 +115,9 @@ def watch_name(job, watchlist):
 
 
 def passes_pay(job, profile):
+    blob = " ".join([job["title"].lower(), (job.get("desc") or "").lower()])
+    if _has(blob, "unpaid"):
+        return False
     pay = profile.get("pay") or {}
     stipend = job.get("stipend_inr_month")
     if stipend is not None:  # a stated figure always decides
@@ -111,6 +135,11 @@ def heuristic_score(job, profile):
     if any(_has(title, k) for k in ("intern", "interns", "internship")):
         s += 1
     if any(_has(title, k) for k in profile.get("priority_keywords", [])):
+        s += 1
+    # tiered boost on top: tier1 (Spring/Java backend) > tier2 (DevOps) > plain priority match above
+    if any(_has(title, k) for k in profile.get("priority_tier1", [])):
+        s += 2
+    elif any(_has(title, k) for k in profile.get("priority_tier2", [])):
         s += 1
     if _loc_ok((job.get("location") or "").lower(), profile):
         s += 1

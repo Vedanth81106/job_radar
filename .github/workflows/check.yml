@@ -25,6 +25,10 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          TEXTMEFLOW_APIKEY: ${{ secrets.TEXTMEFLOW_APIKEY }}
+          TEXTMEFLOW_PHONE: ${{ secrets.TEXTMEFLOW_PHONE }}
+          TEXTMEBOT_APIKEY: ${{ secrets.TEXTMEBOT_APIKEY }}
+          TEXTMEBOT_PHONE: ${{ secrets.TEXTMEBOT_PHONE }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
@@ -38,4 +42,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          TEXTMEFLOW_APIKEY: ${{ secrets.TEXTMEFLOW_APIKEY }}
+          TEXTMEFLOW_PHONE: ${{ secrets.TEXTMEFLOW_PHONE }}
+          TEXTMEBOT_APIKEY: ${{ secrets.TEXTMEBOT_APIKEY }}
+          TEXTMEBOT_PHONE: ${{ secrets.TEXTMEBOT_PHONE }}
         run: python agent.py test

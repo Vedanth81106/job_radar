@@ -593,8 +593,12 @@ def collect_all(cfg, light=False, extra=None):
                 j.update(src=key, verifiable=not capped)
                 jobs.append(j)
 
+    try:  # optional vendored scrapers (internshala / indeed / wellfound), off unless enabled in config
+        from extra_sources import SOURCES as EXTRA_SOURCES
+    except Exception:
+        EXTRA_SOURCES = {}
     for name, fn in (("internscan", internscan), ("amazon", amazon), ("interndoor", interndoor), ("adzuna", adzuna),
-                     ("themuse", themuse), ("atlassian", atlassian), ("linkedin", linkedin)):
+                     ("themuse", themuse), ("atlassian", atlassian), ("linkedin", linkedin), *EXTRA_SOURCES.items()):
         conf = cfg.get(name)
         if not conf or conf.get("enabled") is False:
             continue

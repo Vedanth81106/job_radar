@@ -20,7 +20,7 @@ from notify import (alert_email, digest_email, digest_push_text, push, send_emai
                     send_whatsapp, telegram_job_text, alert_markdown, digest_markdown, program_email,
                     program_markdown, program_push_text, fmt_dt, opportunities_markdown)
 from scoring import (heuristic_score, is_elite, llm_enrich, passes_batch, passes_filters, passes_pay,
-                     passes_title_rules, is_offtrack, watch_name)
+                     passes_remote, passes_title_rules, is_offtrack, watch_name)
 
 ROOT = Path(__file__).parent
 STATE_PATH = ROOT / "state" / "state.json"
@@ -177,7 +177,7 @@ def scan(cfg, state, news=True, light=False):
             j["stipend_inr_month"] = parse_pay(j.get("desc", ""))
         score = heuristic_score(j, profile)
         wn = watch_name(j, watchlist)  # FAANG / MANGO / your big-tech list: always reported
-        if not (passes_batch(j, profile) and passes_pay(j, profile)) or (score < acfg["digest_min_score"] and not wn):
+        if not (passes_batch(j, profile) and passes_remote(j, profile) and passes_pay(j, profile)) or (score < acfg["digest_min_score"] and not wn):
             rejected[j["id"]] = ts
             continue
         extra = {}

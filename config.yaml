@@ -1,37 +1,42 @@
 # ---------------------------------------------------------------
 # Job Radar configuration. Edit this file, commit, push. No secrets here.
-# Current setup: internships in INDIA for the 2028 graduating batch, favouring well-paying companies.
+# Current setup (Vedanth): REMOTE internships worldwide for a 2028-batch student.
+# Priority: Spring Boot / Java backend > DevOps > fullstack/frontend/FastAPI. Paid only (unpaid dropped).
 # ---------------------------------------------------------------
 
 profile:
   # Title must contain one of these (internship / entry-level signal)
   include_keywords: [intern, interns, internship, "summer analyst", "summer associate", fellowship, trainee, apprentice, "pre-final", "pre final"]   # internships only (not graduate programs)
   # ...and one of these (tech role signal)
-  role_keywords: [software, engineer, engineering, developer, sde, swe, "machine learning", ml, ai, "data scientist", "data science", technology, technical, "information technology", backend, "back end", frontend, "full stack", fullstack, research, cloud, devops, security, python, java, "c++"]
+  role_keywords: [software, engineer, engineering, developer, sde, swe, backend, "back end", "backend engineer", java, "spring boot", spring, devops, "site reliability", sre, platform, infrastructure, cloud, ci/cd, frontend, "front end", "full stack", fullstack, python, fastapi, react, "next.js", technology, technical]
   # Titles containing these are dropped
   exclude_keywords: [senior, sr, staff, principal, manager, director, lead, head, vp, "phd", hardware, silicon, asic, mechanical, civil, chemical, marketing, sales, graphics, motion, interaction, astronomy, events, finance, accounting, legal, recruiter, "human resources"]
-  # Roles that fit a software / AI-ML student poorly: score -3 and no automatic big-tech alert (still listed in the report)
-  role_penalty: [support, qa, quality, tester, testing, helpdesk, customer, network, embedded, soc, "data entry", operations, "sales engineer"]
+  # Roles that fit a software / backend student poorly: score -3 and no automatic big-tech alert (still listed in the report)
+  role_penalty: [support, qa, quality, tester, testing, helpdesk, customer, embedded, soc, "data entry", operations, "sales engineer"]
   # Extra points in ranking
-  priority_keywords: [ai, ml, "machine learning", "software engineer", "software engineering", sde, swe, backend, cloud, "data science"]
-  skills: [python, "c++", java, "machine learning", ai, aws, tensorflow, pytorch, llm, fastapi, docker]
+  priority_keywords: [java, "spring boot", spring, "software engineer", "software engineering", sde, swe, backend, "back end", devops, "full stack", fullstack, frontend, "front end"]
+  priority_tier1: [java, "spring boot", spring, backend, "back end"]   # +2 on top of priority_keywords: Spring/Java backend first
+  priority_tier2: [devops, "site reliability", sre, platform, infrastructure, "ci/cd"]   # +1: DevOps second
+  skills: [java, "spring boot", "spring security", "spring data jpa", postgresql, docker, "docker compose", "github actions", "ci/cd", linux, maven, git, traefik, rabbitmq, jwt, "rest api", fastapi, python, react, "next.js", javascript, tailwind]
   target_year: 2027          # internship year you are aiming for
   graduation_year: 2028      # your batch. Postings that name other batches (e.g. "2026 graduates") are dropped.
   tech_only: true            # false = internships in every field
 
-  # INDIA ONLY: location must name India or an Indian city. Plain "Remote" is NOT accepted.
-  india_only: true
-  locations: [india, bengaluru, bangalore, hyderabad, pune, gurgaon, gurugram, delhi, "new delhi", noida, mumbai, "navi mumbai", thane, chennai, kolkata, ahmedabad, kochi, jaipur, chandigarh, indore, coimbatore, trivandrum, thiruvananthapuram, lucknow, bhubaneswar, vadodara, nagpur, mysuru, mysore]
+  # GLOBAL REMOTE: any location accepted, but a remote-ish word must appear (title/location/desc).
+  # Plain city strings (onsite/hybrid) are dropped by scoring.passes_remote. Unknown location = kept until desc is fetched.
+  india_only: false
+  remote_only: true
+  locations: []   # empty = any location passes the location check; remote_only does the real gating
 
   # "GOOD PACKAGES". Most Indian internship posts do not publish pay, so two signals are combined:
   #   1. a stated stipend (when the posting lists one) must be at least min_stipend_inr_month
   #   2. companies on top_companies get a score boost (my guess at who pays well: edit freely)
   pay:
-    min_stipend_inr_month: 40000
+    min_stipend_inr_month: 5000   # only if an INR stipend is stated; USD/unstated = kept (pay parser is INR-only). 'unpaid' in text = always dropped
     only_known_good: false   # true = if pay is NOT stated, report only companies on top_companies
     # The best-paying employers: score +3 (top_companies get +2). Stipend blogs disagree, so this is rank, not a promise.
-    elite_companies: [google, microsoft, meta, apple, netflix, amazon, atlassian, uber, "goldman sachs", "morgan stanley", "de shaw", "d e shaw", "tower research", arcesium, rubrik, databricks, nvidia, adobe, flipkart, "jane street", optiver, graviton, linkedin, salesforce, intuit, visa, stripe, openai, anthropic]
-    top_companies: [google, microsoft, meta, apple, netflix, visa, mastercard, dell, meta, apple, linkedin, hpe, amazon, atlassian, adobe, uber, stripe, databricks, nvidia, salesforce, "goldman sachs", "morgan stanley", jpmorgan, "american express", intuit, paypal, walmart, flipkart, phonepe, razorpay, cred, meesho, swiggy, zomato, "d e shaw", "de shaw", "tower research", graviton, "jane street", optiver, arcesium, rubrik, nutanix, oracle, sap, cisco, qualcomm, intel, "texas instruments", samsung, vmware, broadcom, servicenow, "palo alto networks", cloudflare, datadog, mongodb, coinbase, figma, openai, anthropic, postman, browserstack, thoughtspot, groww, paytm, airbnb, pinterest, twilio, okta, elastic, gitlab, lyft, asana, vercel, dropbox, duolingo, samsara, carta, webflow, notion, ramp, linear, replit, supabase, palantir, spotify]
+    elite_companies: [google, microsoft, amazon, meta, apple, netflix, atlassian, stripe, databricks, github, gitlab, uber, adobe, shopify, openai, anthropic, salesforce, oracle, linkedin]
+    top_companies: [google, microsoft, amazon, meta, apple, netflix, atlassian, stripe, databricks, github, gitlab, shopify, zapier, automattic, doist, buffer,deel, remote, uber, adobe, salesforce, oracle, linkedin, intuit, visa, mastercard, cisco, nvidia, mongodb, cloudflare, figma, notion, vercel, notion, palantir, spotify, discord, robinhood, twilio, elastic, okta, coinbase, airbnb, pinterest, lyft, dropbox, duolingo]
 
 alerts:
   digest_min_score: 4     # jobs below this are ignored completely
@@ -76,9 +81,10 @@ internscan:
 # Best source for India: Adzuna job search (free key at developer.adzuna.com).
 # Needs ADZUNA_APP_ID / ADZUNA_APP_KEY secrets. Skipped silently until you add them.
 adzuna:
-  country: in
-  max_days_old: 7
-  queries: ["software engineer intern", "sde intern", "machine learning intern", "ai intern", "software intern 2028 batch", "summer intern 2027"]
+  enabled: false   # single-country (below) contradicts global-remote; enable + set country/queries when adding keys
+  country: us
+  max_days_old: 14
+  queries: ["remote software engineer intern", "remote backend intern", "remote devops intern", "remote java intern"]
 
 # InternDoor: free RSS of new engineering internships / entry-level jobs in India, listed within minutes of going live.
 # It reads employers on Workday, Oracle and Greenhouse (Visa, Amazon, Amex, Cisco...), so it fills gaps no single API can.
@@ -91,30 +97,21 @@ interndoor:
 # LinkedIn often blocks datacenter IPs (GitHub's runners): if "linkedin" shows under Source problems, add a
 # LINKEDIN_PROXY secret (a residential/home proxy URL) or run `python agent.py loop` from your own PC / a VPS.
 linkedin:
-  enabled: false
+  enabled: false   # LinkedIn blocks GitHub datacenter IPs; enable only with LINKEDIN_PROXY or local loop.
   max_age_seconds: 1800
   pause_seconds: 1
   queries:
-    - {keywords: "software engineer intern", location: "India"}
-    - {keywords: "software development engineer intern", location: "India"}
-    - {keywords: "machine learning intern", location: "India"}
-    # big tech / FAANG and other top companies by name (LinkedIn search accepts AND / OR / quotes)
-    - {keywords: 'intern AND (Amazon OR Google OR Microsoft OR Meta OR Apple OR Netflix OR Uber OR Adobe OR Atlassian OR Salesforce OR Oracle OR NVIDIA)', location: "India", internship_only: false}
-    - {keywords: 'intern AND ("Goldman Sachs" OR "Morgan Stanley" OR JPMorgan OR Visa OR Mastercard OR PayPal OR Intuit OR Cisco OR Qualcomm OR "Texas Instruments" OR Walmart OR Flipkart)', location: "India", internship_only: false}
-    # women-specific hiring and 3rd-year / 2028 batch
-    - {keywords: '(women OR girls OR "women in tech") AND intern', location: "India", internship_only: false}
-    - {keywords: '"2028 batch" OR "pre-final year" OR "third year" OR "summer intern 2027"', location: "India", internship_only: false}
-    - {keywords: "intern", company_id: 1337, location: "India", internship_only: false}   # LinkedIn's own openings
-    # simple fallbacks (in case a boolean search returns nothing), every 3rd round
-    - {keywords: "women in tech intern", location: "India", internship_only: false, every_n: 3}
-    - {keywords: "2028 batch intern", location: "India", internship_only: false, every_n: 3}
-    - {keywords: "summer intern 2027", location: "India", every_n: 3}
+    - {keywords: '"backend" intern remote', location: ""}
+    - {keywords: '"spring boot" intern remote', location: ""}
+    - {keywords: '"devops" intern remote', location: ""}
+    - {keywords: '"java developer" intern remote', location: ""}
+    - {keywords: '"software engineer" intern remote', location: ""}
 
 # Amazon: reads amazon.jobs directly (their qualifications text is used to check the batch, e.g. "graduating in 2027").
 amazon:
   enabled: true
   query: intern
-  queries: [intern, internship, "software development engineer", "SDE", "university graduate 2027", "applied scientist"]
+  queries: [intern, internship, "software development engineer", "SDE", "backend engineer intern", "devops engineer intern", "applied scientist"]
   pages: 3
 
 # Atlassian: reads their careers listing feed (best effort; a wrong address shows under Source problems).
@@ -125,6 +122,35 @@ atlassian:
 themuse:
   enabled: false   # its API address now returns 404 (and it lists few India roles)
   pages: 5
+
+# ---------------- vendored scrapers (the three cloned folders in this repo) ----------------
+# Each needs `pip install -r requirements-extras.txt`; Indeed and Wellfound also need a
+# ScrapeOps proxy key (free plan at scrapeops.io) as the SCRAPEOPS_API_KEY secret.
+# They are slow full-page crawls, so they only run in FULL scans (never the fast lane).
+internshala:
+  enabled: true
+  every_hours: 1        # it is a light listing fetch, once an hour is plenty
+  query: ""             # free-text search, e.g. "backend"
+  category: "Software Development"
+  location: ""          # city, e.g. Bangalore; empty = all
+  work_from_home: true
+  min_stipend: null     # rupees/month
+  pages: 1
+indeed:
+  enabled: true
+  every_hours: 12       # Scrapy crawl: keep it rare to protect the ScrapeOps free quota
+  max_requests: 120     # hard page cap per crawl (CLOSESPIDER_PAGECOUNT)
+  spider: indeed_search   # indeed_search = summary cards; indeed_jobs = full descriptions (slower)
+  keywords: "backend intern|devops intern|java intern"
+  locations: "Remote|India"
+  max_items: 100
+wellfound:
+  enabled: true
+  every_hours: 12       # Scrapy crawl: same quota protection
+  max_requests: 80
+  keyword: "software engineer intern"
+  location: united-states   # URL slug wellfound uses, e.g. united-states or remote
+  max_items: 100
 
 # Pages with no API (Google, Microsoft, a specific posting...). You get an alert when
 # the status flips open <-> closed. JavaScript-heavy pages may be inconclusive.
@@ -140,328 +166,49 @@ watch_urls: []
 #   must_match  - words the headline must contain          also_match - (optional) at least one of these too
 #   urls        - official pages to watch (add the real registration page when it exists)
 # ---------------------------------------------------------------
-# BIG-TECH WATCHLIST (FAANG / MANGO + favourites). Every new internship from these companies that matches India + internship
-# alerts you even if its score is low, and the daily report shows what is open at each one (or that nothing is).
+# BIG-TECH / REMOTE-FIRST WATCHLIST. Matching companies alert instantly even below instant_min_score
+# (unless the role is on the offtrack penalty list).
 watchlist:
+  - {name: GitLab, match: [gitlab]}
+  - {name: Atlassian, match: [atlassian]}
+  - {name: Stripe, match: [stripe]}
+  - {name: Databricks, match: [databricks]}
   - {name: Google, match: [google]}
   - {name: Microsoft, match: [microsoft]}
   - {name: Amazon, match: [amazon]}
   - {name: Meta, match: [meta, facebook]}
-  - {name: Apple, match: [apple]}
   - {name: Netflix, match: [netflix]}
-  - {name: OpenAI, match: [openai]}
-  - {name: NVIDIA, match: [nvidia]}
-  - {name: Atlassian, match: [atlassian]}
   - {name: Uber, match: [uber]}
-  - {name: Adobe, match: [adobe]}
-  - {name: Salesforce, match: [salesforce]}
-  - {name: Goldman Sachs, match: ["goldman sachs"]}
-  - {name: Flipkart, match: [flipkart]}
-  - {name: Walmart, match: [walmart]}
-  - {name: LinkedIn, match: [linkedin]}
-  - {name: Stripe, match: [stripe]}
-  - {name: Databricks, match: [databricks]}
+  - {name: Shopify, match: [shopify]}
+  - {name: GitHub, match: [github]}
 
-# After a program alerts once, stay quiet about it for this many days (no repeats for the same hiring).
+# After a program alerts once, stay quiet for this many days.
 program_cooldown_days: 30
-programs:
-  - name: "Google Girl Hackathon"
-    news: '"Girl Hackathon" Google India'
-    must_match: ["girl hackathon"]
-    urls: ["https://goo.gle/GirlHackathon"]
-  - name: "Flipkart GRiD"
-    news: '"Flipkart GRiD"'
-    must_match: ["grid"]
-    urls: ["https://flipkartearlycareers.hirepro.in/"]
-  - name: "Flipkart Girls Wanna Code"
-    news: '"Girls Wanna Code" Flipkart'
-    must_match: ["girls wanna code"]
-    urls: []
-  - name: "Uber HackTag"
-    news: '"Uber HackTag"'
-    must_match: ["hacktag"]
-    urls: []
-  - name: "Walmart CodeHers"
-    news: '"CodeHers" Walmart'
-    must_match: ["codehers"]
-    urls: []
-  - name: "Salesforce AI Challenge"
-    news: 'Salesforce (hackathon OR challenge) students India'
-    must_match: ["salesforce"]
-    also_match: [hackathon, challenge, student, campus, fresher, intern, bootcamp]
-    urls: []
-  - name: "Goldman Sachs Summer Analyst (India)"
-    news: '"Goldman Sachs" summer analyst India 2027'
-    must_match: ["goldman sachs"]
-    also_match: ["summer analyst", "intern", "analyst program", "campus", "students"]
-    urls: []
-  - name: "Microsoft internships (India)"
-    news: 'Microsoft internship India 2027 applications'
-    must_match: ["microsoft"]
-    also_match: ["intern", "explore microsoft", "engage"]
-    urls: []
-  - name: "Amazon internships and challenges (India)"
-    news: 'Amazon internship India 2027 SDE intern OR "ML Challenge" OR HackOn'
-    must_match: ["amazon"]
-    also_match: ["intern", "sde", "wow", "ml challenge", "hackon"]
-    urls: []
-  - name: "Atlassian internship (India)"
-    news: 'Atlassian internship India'
-    must_match: ["atlassian"]
-    also_match: ["intern"]
-    urls: []
-  - name: "Uber internship (India)"
-    news: 'Uber internship India software engineering intern'
-    must_match: ["uber"]
-    also_match: ["intern"]
-    urls: []
-  - name: "JPMorgan Summer Analyst (India)"
-    news: 'JPMorgan summer analyst India 2027'
-    must_match: ["jpmorgan", "jp morgan"]
-    also_match: ["intern", "summer analyst", "analyst program"]
-    urls: []
-  - name: "Morgan Stanley technology internship (India)"
-    news: '"Morgan Stanley" technology summer analyst India 2027'
-    must_match: ["morgan stanley"]
-    also_match: ["intern", "summer analyst", "analyst program", "campus"]
-    urls: []
-  - name: "Walmart Sparkathon"
-    news: 'Walmart Sparkathon'
-    must_match: ["sparkathon"]
-    urls: []
-  - name: "Microsoft Engage"
-    news: '"Microsoft Engage" 2027'
-    must_match: ["microsoft engage"]
-    urls: []
-  - name: "Google Summer of Code"
-    news: '"Google Summer of Code" 2027'
-    must_match: ["summer of code", "gsoc"]
-    urls: []
+# Hackathons/challenges to watch via Google News + official pages. Empty = off.
+# Add entries like: {name: "X", news: '"X" students', must_match: ["x"], urls: ["https://..."]}
+programs: []
 
-  - name: "Google internships (India)"
-    news: 'Google internship India 2027 students apply'
-    must_match: ["google"]
-    also_match: ["intern", "internship"]
-    urls: []
-  - name: "Meta internships (India)"
-    news: 'Meta internship India 2027 students'
-    must_match: ["meta"]
-    also_match: ["intern", "internship"]
-    urls: []
-  - name: "Apple internships (India)"
-    news: 'Apple internship India students 2027'
-    must_match: ["apple"]
-    also_match: ["intern", "internship"]
-    urls: []
-  - name: "Netflix internships"
-    news: 'Netflix internship students India'
-    must_match: ["netflix"]
-    also_match: ["intern", "internship"]
-    urls: []
-  - name: "WiSE@TI Hackathon (women, Texas Instruments)"
-    news: '"WiSE@TI" hackathon'
-    must_match: ["wise@ti", "wise ti"]
-    urls: []
-  - name: "BNY Code Divas (women)"
-    news: '"Code Divas" BNY'
-    must_match: ["code divas"]
-    urls: []
-  - name: "Adobe Codiva (women)"
-    news: '"Adobe Codiva"'
-    must_match: ["codiva"]
-    urls: []
-  - name: "Adobe India Women-in-Technology Scholarship"
-    news: 'Adobe India "Women-in-Technology" scholarship'
-    must_match: ["women-in-technology", "women in technology"]
-    also_match: ["adobe"]
-    urls: ["https://research.adobe.com/adobe-india-women-in-technology-scholarship/"]
-  - name: "Amazon WoW (women)"
-    news: '"Amazon WoW" women engineering students'
-    must_match: ["amazon wow"]
-    urls: []
-  - name: "Amazon Propel Program"
-    news: '"Amazon Propel" students India'
-    must_match: ["propel"]
-    also_match: ["amazon"]
-    urls: []
-  - name: "Uber She++ (women)"
-    news: 'Uber "She++" OR UberSTAR women engineers'
-    must_match: ["she++", "uberstar"]
-    urls: []
-  - name: "Microsoft Codess (women)"
-    news: '"Microsoft Codess" OR "Codess" women engineering students India'
-    must_match: ["codess"]
-    urls: []
-  - name: "Grace Hopper Celebration India (AnitaB.org India scholarships)"
-    news: '"Grace Hopper Celebration India" scholarship OR "Advancing Inclusion" AnitaB.org India'
-    must_match: ["grace hopper celebration india", "ghci", "advancing inclusion", "anitab"]
-    urls: []
-  - name: "Google WE Program (TalentSprint, women engineers)"
-    news: '"Women Engineers" TalentSprint Google program applications'
-    must_match: ["women engineers", "talentsprint"]
-    also_match: ["google", "we program", "cohort"]
-    urls: ["https://we.talentsprint.com/"]
-  - name: "Google India Women in STEM Scholarship"
-    news: '"Women in STEM" scholarship Google India'
-    must_match: ["women in stem"]
-    also_match: ["google"]
-    urls: []
-  - name: "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)"
-    news: '"Winter Hacks" AWS Amazon India students fast-track interview'
-    must_match: ["winter hacks", "winterhacks", "bharat builds"]
-    also_match: ["aws", "amazon", "wemakedevs"]
-    urls: ["https://wemakedevs.org/aws/winter"]
-  - name: "HackOn with Amazon"
-    news: '"HackOn with Amazon" season 7'
-    must_match: ["hackon"]
-    also_match: ["amazon"]
-    urls: []
-  - name: "Salesforce Futureforce internships (India)"
-    news: 'Salesforce Futureforce internship India 2027 apply'
-    must_match: ["futureforce"]
-    urls: []
-  - name: "Morgan Stanley Code to Give"
-    news: '"Code to Give" Morgan Stanley India students'
-    must_match: ["code to give"]
-    also_match: ["morgan stanley"]
-    urls: []
-  - name: "Infosys HackWithInfy"
-    news: 'HackWithInfy Infosys 2027 registration'
-    must_match: ["hackwithinfy", "hack with infy"]
-    urls: []
-  - name: "JPMorgan Code for Good (India)"
-    news: '"Code for Good" JPMorgan India students 2027'
-    must_match: ["code for good"]
-    also_match: ["jpmorgan", "jp morgan", "jpmc"]
-    urls: []
-  - name: "Adobe University Hackathon"
-    news: 'Adobe University Hackathon India 2027 students'
-    must_match: ["adobe"]
-    also_match: ["university hackathon", "india hackathon", "adobe hackathon"]
-    urls: []
-  - name: "TCS CodeVita"
-    news: 'TCS CodeVita 2027 registration'
-    must_match: ["codevita"]
-    urls: []
-  - name: "LinkedIn Wintathon / CoachIn (women)"
-    news: 'LinkedIn Wintathon OR CoachIn India women engineering students'
-    must_match: ["wintathon", "coachin"]
-    urls: []
-  - name: "Goldman Sachs India Hackathon"
-    news: '"Goldman Sachs" India Hackathon 2027'
-    must_match: ["goldman sachs"]
-    also_match: ["hackathon"]
-    urls: []
-  - name: "The Big Code (Google)"
-    news: '"The Big Code" Google hackathon'
-    must_match: ["big code"]
-    urls: []
-  - name: "Flipkart Runway"
-    news: '"Flipkart Runway"'
-    must_match: ["runway"]
-    also_match: ["flipkart"]
-    urls: []
-
-  - name: "LinkedIn internships (India)"
-    news: 'LinkedIn software engineering intern India 2027 applications'
-    must_match: ["linkedin"]
-    also_match: ["intern", "internship"]
-    cooldown_days: 2
-    urls: []
-
-# ---------------------------------------------------------------
-# OPPORTUNITY TRACKER: a hand-built map of well-paid internships for a 2028 graduate (3rd year) aiming at summer 2027.
-# Shown in the daily report and in reports/opportunities.md. Edit freely.
-#   match = company names; the report then lists the ACTUAL open job links the radar sees for them.
-#   url   = only a specific official page (never a platform home page).   months = when it usually opens (1 = Jan).
-#   now: true = check / apply now.   confidence: confirmed = seen on a recent edition; reported = one website says so;
-#   typical = usual pattern, verify.   tier Women = programs for women (own section in the report).
-# Stipend blogs disagree wildly (roughly Rs 40k to 1.5 lakh a month for tier A), so no figures here.
-# ---------------------------------------------------------------
+# Hand-built tracker shown in the daily digest (reports/opportunities.md). Not used for filtering.
+# match = company names to pull live links for; months = usual opening months; now: true = apply now.
 opportunities:
-  - {name: "Goldman Sachs Summer Analyst 2027 (India)", match: ["goldman sachs"], tier: A, batch: "2028 graduates", months: [7, 8, 9, 10, 11], now: true, confidence: reported, where: "search 'Summer Analyst' + India on higher.gs.com", note: "applications opened 1 Jul for the 2028 batch, rolling review: apply now if you have not"}
-  - {name: "Microsoft Software Engineering Internship (India)", match: [microsoft], tier: A, batch: "penultimate-year students", months: [8, 9, 10, 11, 12], now: true, confidence: reported, where: "Microsoft careers, filter India + internship", note: "the regular SWE track targets penultimate-year students, which is you"}
-  - {name: "Morgan Stanley Technology Summer Analyst (India)", match: ["morgan stanley"], tier: A, batch: "2028 graduates", months: [8, 9, 10, 11], now: true, confidence: typical, where: "Morgan Stanley careers", note: "usually Aug to Nov, check the page today"}
-  - {name: "JPMorgan Summer Analyst (India)", match: [jpmorgan, "jp morgan"], tier: A, batch: "2028 graduates", months: [8, 9, 10, 11, 12], now: true, confidence: reported, where: "JPMorgan careers", note: "rolling, India 2027 dates not yet published"}
-  - {name: "Atlassian Software Engineering Intern (India)", match: [atlassian], tier: A, batch: "check posting", months: [8, 9, 10, 11, 12], confidence: typical, where: "Atlassian careers", note: "radar reads Atlassian's board (if the address works) and watches news"}
-  - {name: "Uber Software Engineering Intern (India)", match: [uber], tier: A, batch: "check posting", months: [8, 9, 10, 11, 12], confidence: typical, where: "Uber careers", note: "radar watches news and InternScan/InternDoor"}
-  - {name: "Adobe Summer Intern (India)", match: [adobe], tier: A, batch: "check posting", months: [8, 9, 10, 11, 12], confidence: typical, where: "Adobe careers", note: "radar reads Adobe's main Workday site"}
-  - {name: "Amazon SDE Intern (India)", match: [amazon], tier: A, batch: "current round: 2027 graduates, NOT your batch", months: [8, 9, 10], confidence: confirmed, where: "amazon.jobs", note: "6-month internship; radar reads amazon.jobs and flags a 2028-batch round"}
-  - {name: "LinkedIn Software Engineering Intern (Bengaluru)", match: [linkedin], tier: A, batch: "check posting (an earlier posting asked for 2027 graduates)", months: [12], confidence: typical, where: "LinkedIn careers; apply with LinkedIn Easy Apply", note: "you heard a live link opens for only 1 to 3 hours in December; I could not confirm that. Easy Apply uses your LinkedIn profile, so update it now. The radar polls every 2 minutes in December"}
-  - {name: "Google Software Engineering Intern, Summer 2027", match: [google], tier: A, batch: "2027 and 2028 penultimate", months: [5, 6], confidence: reported, where: "Google careers", note: "applications closed around 28 Jun 2026; you are already in this process, so prepare. Next cycle opens around Jun 2027"}
-  - {name: "Meta, Apple, Netflix, OpenAI internships", match: [meta, apple, netflix, openai], tier: A, batch: "check posting", months: [8, 9, 10, 11, 12], confidence: typical, where: "each company's careers site", note: "India internships are rare; the radar keeps checking and watches news"}
-  - {name: "Quant and trading: DE Shaw, Tower Research, Graviton, Arcesium, Optiver", match: ["de shaw", "d e shaw", "tower research", graviton, arcesium, optiver], tier: A, batch: "check posting", months: [8, 9, 10, 11, 12, 1], confidence: typical, where: "each firm's careers page", note: "among the highest paid; strong DSA and competitive programming helps"}
-  - {name: "Flipkart summer internship", match: [flipkart], tier: A, batch: "check posting", months: [9, 10, 11, 12], confidence: typical, where: "Flipkart Early Careers", url: "https://flipkartearlycareers.hirepro.in/", note: "often reached through GRiD or campus; radar watches the Early Careers site"}
-  - {name: "Walmart Global Tech summer intern", match: [walmart], tier: A, batch: "check posting", months: [8, 9, 10], confidence: typical, where: "Walmart careers", note: "InternScan covers Walmart Global Tech"}
-  - {name: "Salesforce, Intuit, ServiceNow, Oracle, SAP Labs", match: [salesforce, intuit, servicenow, oracle, sap], tier: B, batch: "check posting", months: [8, 9, 10, 11, 12], confidence: typical, where: "each careers page", note: "Salesforce is read directly from Workday; the others rely on InternDoor and InternScan"}
-  - {name: "Cisco, PayPal, Visa, Mastercard, Intel, HPE", match: [cisco, paypal, visa, mastercard, intel, hpe, hewlett], tier: B, batch: "check posting", months: [8, 9, 10, 11, 12, 1], confidence: typical, where: "each Workday careers site", note: "all read directly by the radar"}
-  - {name: "NVIDIA, Qualcomm, Texas Instruments, Samsung R&D", match: [nvidia, qualcomm, "texas instruments", samsung], tier: B, batch: "check posting", months: [8, 9, 10, 11, 12], confidence: typical, where: "each careers page", note: "NVIDIA is read directly; Qualcomm comes via InternScan"}
-  - {name: "Product startups: Razorpay, CRED, Meesho, Swiggy, Zomato, Groww, PhonePe", match: [razorpay, cred, meesho, swiggy, zomato, groww, phonepe], tier: B, batch: "check posting", months: [9, 10, 11, 12], confidence: typical, where: "each careers page", note: "CRED and Meesho are read directly"}
-  - {name: "Google Girl Hackathon", tier: Women, batch: "2026 to 2029 batches on the 2025 edition", months: [1, 2, 3], confidence: confirmed, where: "official page", url: "https://goo.gle/GirlHackathon", note: "2025 registration ran 20 Jan to 11 Mar; radar watches the page and the news"}
-  - {name: "Flipkart Girls Wanna Code", tier: Women, batch: "7.0 targeted the 2028 batch", months: [12, 1], confidence: confirmed, where: "Flipkart Early Careers (registration on Unstop)", note: "7.0 closed 15 Jan 2026. 6.0 was limited to selected women-only colleges, so check whether yours is listed. The next edition may target 2029"}
-  - {name: "WiSE@TI Hackathon (Texas Instruments)", tier: Women, batch: "women engineering students graduating 2028 (2026 edition)", months: [4, 5], confidence: reported, where: "Unstop", note: "2026 deadline was 29 Apr; Rs 3 lakh prizes and internship opportunities"}
-  - {name: "BNY Code Divas", tier: Women, batch: "check edition", months: [2, 3], confidence: reported, where: "Unstop", note: "2026 deadline was 31 Mar"}
-  - {name: "Adobe India Women-in-Technology Scholarship", tier: Women, batch: "women in computing", months: [], confidence: reported, where: "official page", url: "https://research.adobe.com/adobe-india-women-in-technology-scholarship/", note: "includes a summer internship at Adobe India for the recipient; dates are posted on the portal"}
-  - {name: "Adobe Codiva", tier: Women, batch: "check edition", months: [], confidence: reported, where: "Adobe", note: "coding contest for women in engineering; winners get internship opportunities"}
-  - {name: "Amazon WoW", tier: Women, batch: "women engineering students", months: [], confidence: reported, where: "Amazon", note: "mentorship and networking with Amazon leaders and recruiters, with internship pathways"}
-  - {name: "Uber She++ / UberSTAR", tier: Women, batch: "check edition", months: [], confidence: reported, where: "Uber", note: "mentorship and learning programme for women and underrepresented students"}
-  - {name: "Walmart CodeHers", tier: Women, batch: "check edition", months: [], confidence: typical, where: "Unstop", note: "dates not found; radar watches news"}
-  - {name: "Grace Hopper Celebration India (AnitaB.org India)", tier: Women, batch: "women STEM students; Advancing Inclusion scholarships", months: [6, 7, 8, 9, 10], confidence: reported, where: "AnitaB.org India", note: "GHCI 2027 is 20 to 22 Jan 2027 in Bengaluru; scholarship applications for it were reported open in June. Check the AnitaB.org India page for the current status"}
-  - {name: "Google WE Program (TalentSprint)", tier: Women, batch: "women engineering students; 2-year programme", months: [], confidence: reported, where: "we.talentsprint.com", note: "supported by Google; Cohort 7 applications were listed as open. Check the page for the current deadline and eligible years"}
-  - {name: "Google India Women in STEM Scholarship", tier: Women, batch: "check edition", months: [9, 10, 11], confidence: reported, where: "Google India", note: "the 2026 edition was listed with a 6 Nov 2026 deadline on a third-party site (not confirmed on a Google page); the radar watches news for the next one"}
-  - {name: "Microsoft Engage and Codess", tier: Women, batch: "Engage targets 2nd-year students", months: [2, 3, 4], confidence: reported, where: "Microsoft", note: "top Engage performers are interviewed for Codess or internships"}
-  - {name: "Flipkart GRiD", tier: Program, batch: "8.0 accepted 2027 to 2030 batches", months: [6, 7], confidence: confirmed, where: "Flipkart Early Careers", url: "https://flipkartearlycareers.hirepro.in/", note: "8.0 registration ran about 19 Jun to 12 Jul 2026, so the next one is around Jun 2027"}
-  - {name: "AWS Winter Hacks (Bharat Builds Tour)", tier: Program, batch: "university students in India, 18+ (open to 2028)", months: [12], confidence: reported, where: "wemakedevs.org/aws/winter", note: "online, 17 to 20 Dec 2026, teams of 1 to 4, free; top 10 students get a fast-track Amazon interview. One tour signup covers all events"}
-  - {name: "HackOn with Amazon", tier: Program, batch: "2028 batch (per a summary; check CGPA rule)", months: [5], confidence: typical, where: "Amazon / Unstop", note: "season 7 expected around May 2027; leads to SDE internship / full-time PPIs. Team event from the same college"}
-  - {name: "Salesforce Futureforce internships (India)", tier: Program, batch: "3rd-year B.Tech", months: [12, 1], confidence: reported, where: "Salesforce careers", note: "a summary listed the Summer 2027 internship as open in Dec 2026 (Bengaluru/Hyderabad); check the Salesforce careers page"}
-  - {name: "Morgan Stanley Code to Give", tier: Program, batch: "check edition", months: [1, 2], confidence: typical, where: "Morgan Stanley", note: "virtual social-impact hackathon; expected Jan to Feb 2027; can lead to Summer Analyst interviews"}
-  - {name: "Infosys HackWithInfy", tier: Program, batch: "check edition", months: [2], confidence: typical, where: "HackerRank / Infosys", note: "expected Feb 2027; individual coding contest with pre-placement interviews"}
-  - {name: "JPMorgan Code for Good (India)", tier: Program, batch: "check edition", months: [8], confidence: typical, where: "JPMorgan", note: "expected Aug 2027; coding test then a 24 to 48 hour team build; main SWE internship funnel"}
-  - {name: "Adobe University Hackathon", tier: Program, batch: "teams of 2 to 3 from the same college", months: [8, 9], confidence: typical, where: "Adobe", note: "expected Aug to Sep 2027; leads to pre-placement internship interviews"}
-  - {name: "TCS CodeVita", tier: Program, batch: "check edition", months: [7, 8, 9], confidence: typical, where: "TCS", note: "expected Jul to Sep 2027; top coders get direct interviews for TCS Prime, Digital and Innovation Labs"}
-  - {name: "LinkedIn Wintathon / CoachIn", tier: Women, batch: "check edition", months: [1, 2, 3], confidence: typical, where: "LinkedIn India", note: "expected early 2027; diversity coding/ideation events feeding LinkedIn SWE internship pipelines"}
-  - {name: "Goldman Sachs India Hackathon", tier: Program, batch: "2027 or 2028 graduates", months: [3, 4, 5], confidence: reported, where: "Unstop", note: "12-hour contest; winners get a pre-placement interview"}
-  - {name: "The Big Code (Google)", tier: Program, batch: "check edition", months: [2, 3], confidence: reported, where: "Unstop", note: "2026 deadline was 12 Mar; Rs 6 lakh prize pool"}
-  - {name: "Amazon Propel Program (APP)", tier: Program, batch: "pre-final year students", months: [], confidence: reported, where: "Amazon", note: "online challenge and learning modules, with a chance at an Amazon internship"}
-  - {name: "Uber HackTag", tier: Program, batch: "check edition", months: [2, 3], confidence: typical, where: "Unstop", note: "past editions ran Feb to Mar; radar watches news"}
-  - {name: "Walmart Sparkathon", tier: Program, batch: "check edition", months: [8, 9, 10], confidence: typical, where: "Unstop", note: "radar watches news"}
-  - {name: "Amazon ML Challenge and HackOn", tier: Program, batch: "check edition", months: [8, 9, 10], confidence: typical, where: "Unstop", note: "contest-based route to Amazon interviews"}
-  - {name: "Microsoft Engage", tier: Program, batch: "check edition", months: [2, 3, 4], confidence: typical, where: "Microsoft", note: "mentorship programme that feeds internships"}
-  - {name: "Google Summer of Code 2027", tier: Program, batch: "any student", months: [3, 4], confidence: typical, where: "official page", url: "https://summerofcode.withgoogle.com/", note: "stipend varies by project size; a strong signal on a resume"}
-  - {name: "Salesforce AI Challenge", tier: Program, batch: "unknown", months: [], confidence: typical, where: "official program page", note: "exact program not identified; radar watches news"}
+  - {name: "Remote backend / DevOps internships (general)", match: [gitlab, atlassian, stripe, databricks, github, shopify], tier: A, batch: "2028", months: [1,2,3,4,5,6,7,8,9,10,11,12], now: true, confidence: typical, where: "company boards read directly by the radar", note: "remote filter + backend/devops keywords do the filtering; watchlist companies alert instantly"}
 
-# ---------------------------------------------------------------
-# DISCOVERY: the radar keeps searching the news for internships / hackathons / challenges you did NOT list,
-# and alerts on each new one (one alert per story, links resolved, batch and deadline read from the article).
-# A headline needs: an internship/hackathon/challenge word + an apply/open/register word + India/students/2027/2028
-# + a tech word. Stories about batches other than yours are dropped.
-# ---------------------------------------------------------------
+# DISCOVERY: unlisted opportunities from Google News. Needs ALL of: intern/hackathon word + apply/open word
+# + India/students/2027/2028 word + tech word (programs.discover regexes). 'remote' added to queries;
+# titles without a tech/apply word are dropped, so keep queries tight.
 discovery:
   enabled: true
   days: 2
   max_per_run: 5
   max_per_day: 12
   queries:
-    - 'internship applications open India 2027 students'
-    - 'summer internship 2027 India engineering students apply'
-    - 'hackathon registrations open India engineering students 2027'
-    - 'hiring challenge India 2028 batch'
-    - 'off campus internship 2028 batch software'
-    - 'pre-placement offer internship engineering students India 2027'
-    - 'women engineers internship programme India 2027 apply'
-    - 'coding challenge internship opportunity India students open now'
-    - 'women in tech internship India 2027 apply engineering students'
-    - 'hackathon for women engineers India 2028 batch registrations'
-    - 'pre-final year students hiring India 2027 internship apply'
-    - 'third year engineering students internship India 2027 apply open'
-    - 'girls hiring programme India engineering students apply'
-    - 'women only hiring challenge India 2028 batch'
-    - 'scholarship internship programme women computer science students India 2027'
-  exclude: [certificate, scam, fake, course, webinar, "free internship", "work from home", "paid course", fee]
+    - 'remote backend engineer internship applications open students'
+    - 'remote devops internship apply now students'
+    - 'remote java spring boot intern applications open'
+    - 'software engineer intern remote worldwide apply'
+    - 'site reliability intern remote applications open'
+    - 'full stack intern remote apply students 2027'
+  exclude: [certificate, scam, fake, course, webinar, "free internship", "work from home", unpaid, fee, "no stipend"]
 
-# ---------------------------------------------------------------
-# BURST WINDOWS: dates when something may open for only a few hours. Inside the window the radar polls the fast feeds
-# (InternScan, InternDoor, Amazon, news) every `every` seconds and runs the full scan every `full_every`th round.
-# ---------------------------------------------------------------
-burst:
-  - {name: "LinkedIn software engineering internship window", start: "2026-12-01", end: "2026-12-31", every: 60, full_every: 10}
+# BURST WINDOWS: fast-poll date ranges (config.yaml burst). Empty = normal cadence.
+burst: []

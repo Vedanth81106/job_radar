@@ -1,0 +1,8 @@
+# Extra dependencies for the three vendored scrapers (internshala / indeed / wellfound).
+# Install only when you enable them: pip install -r requirements-extras.txt
+scrapy>=2.11
+scrapeops-scrapy
+scrapeops-scrapy-proxy-sdk
+curl_cffi
+lxml
+marshmallow
