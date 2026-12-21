@@ -10,6 +10,7 @@
   "google|customerandpartnersolutionsengineeringinternbsmssummer2027english": "2026-12-19T19:55:37+00:00",
   "hpe|collegeintern": "2026-12-19T19:55:37+00:00",
   "hpe|phdresearchinternairesearchlab": "2026-12-19T19:55:37+00:00",
+  "microntechnology|automationintern": "2026-12-21T10:54:20+00:00",
   "microsoft|appliedsciencesintern": "2026-12-19T19:55:37+00:00",
   "paypal|datascienceintern": "2026-12-20T15:44:10+00:00",
   "paypal|softwareengineerintern": "2026-12-19T19:55:37+00:00",
@@ -248,7 +249,7 @@
    "elite": false,
    "first_seen": "2026-12-21T09:14:12+00:00",
    "id": "id:https://interndoor.com/jobs/cloudsek-security-researcher-intern-ats-greenhouse-cloudsek-6251277004",
-   "last_seen": "2026-12-21T10:23:02+00:00",
+   "last_seen": "2026-12-21T10:54:20+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T08:17:41+00:00",
    "posted_kind": "listed",
@@ -272,7 +273,7 @@
    "elite": false,
    "first_seen": "2026-12-21T05:42:19+00:00",
    "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
-   "last_seen": "2026-12-21T10:23:02+00:00",
+   "last_seen": "2026-12-21T10:54:20+00:00",
    "location": "Bengaluru",
    "posted": "2026-12-21T00:00:00+00:00",
    "posted_kind": "listed",
@@ -284,6 +285,30 @@
    "stipend_inr_month": null,
    "title": "Research Intern - Electrical Systems",
    "url": "https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
+   "verifiable": false,
+   "watch": ""
+  },
+  "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412": {
+   "apply_url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor",
+   "baseline": false,
+   "company": "Micron Technology",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T10:54:20+00:00",
+   "id": "id:https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412",
+   "last_seen": "2026-12-21T10:54:20+00:00",
+   "location": "Sanand - 303A - AT/SSD/MOD, India",
+   "posted": "2026-12-21T00:00:00+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 5,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Automation Intern",
+   "url": "https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412",
    "verifiable": false,
    "watch": ""
   },
@@ -672,12 +697,16 @@
    {
     "name": "GE Vernova",
     "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
+   },
+   {
+    "name": "Micron Technology",
+    "url": "https://micron.wd1.myworkdayjobs.com/External"
    }
   ]
  },
  "programs": {
   "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -773,7 +802,7 @@
    "pages": {}
   },
   "Goldman Sachs India Hackathon": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -882,7 +911,7 @@
    "pages": {}
   },
   "LinkedIn internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -920,7 +949,7 @@
    "pages": {}
   },
   "Morgan Stanley technology internship (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -1123,7 +1152,8 @@
   "2026-12-21T09:17:49+00:00",
   "2026-12-21T09:19:13+00:00",
   "2026-12-21T09:51:48+00:00",
-  "2026-12-21T10:23:02+00:00"
+  "2026-12-21T10:23:02+00:00",
+  "2026-12-21T10:54:20+00:00"
  ],
  "source_stats": {
   "ab:linear": {
