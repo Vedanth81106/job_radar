@@ -143,8 +143,11 @@ def heuristic_score(job, profile):
         s += 1
     if _loc_ok((job.get("location") or "").lower(), profile):
         s += 1
-    if any(_has(blob, k) for k in profile.get("skills", [])):
+    matched = sum(1 for k in profile.get("skills", []) if _has(blob, k))
+    if matched:
         s += 1
+        if matched >= 3:  # many of your skills in one posting: strongly your profile
+            s += 1
     if is_elite(job, profile):
         s += 3  # the best-paying employers
     elif is_top_company(job, profile):

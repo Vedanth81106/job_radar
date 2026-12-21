@@ -35,8 +35,8 @@ profile:
     min_stipend_inr_month: 5000   # only if an INR stipend is stated; USD/unstated = kept (pay parser is INR-only). 'unpaid' in text = always dropped
     only_known_good: false   # true = if pay is NOT stated, report only companies on top_companies
     # The best-paying employers: score +3 (top_companies get +2). Stipend blogs disagree, so this is rank, not a promise.
-    elite_companies: [google, microsoft, amazon, meta, apple, netflix, atlassian, stripe, databricks, github, gitlab, uber, adobe, shopify, openai, anthropic, salesforce, oracle, linkedin]
-    top_companies: [google, microsoft, amazon, meta, apple, netflix, atlassian, stripe, databricks, github, gitlab, shopify, zapier, automattic, doist, buffer,deel, remote, uber, adobe, salesforce, oracle, linkedin, intuit, visa, mastercard, cisco, nvidia, mongodb, cloudflare, figma, notion, vercel, notion, palantir, spotify, discord, robinhood, twilio, elastic, okta, coinbase, airbnb, pinterest, lyft, dropbox, duolingo]
+    elite_companies: []   # brand bias removed: ranking comes from skill/keyword matches
+    top_companies: []   # brand bias removed: ranking comes from skill/keyword matches
 
 alerts:
   digest_min_score: 4     # jobs below this are ignored completely
@@ -170,19 +170,7 @@ watch_urls: []
 # ---------------------------------------------------------------
 # BIG-TECH / REMOTE-FIRST WATCHLIST. Matching companies alert instantly even below instant_min_score
 # (unless the role is on the offtrack penalty list).
-watchlist:
-  - {name: GitLab, match: [gitlab]}
-  - {name: Atlassian, match: [atlassian]}
-  - {name: Stripe, match: [stripe]}
-  - {name: Databricks, match: [databricks]}
-  - {name: Google, match: [google]}
-  - {name: Microsoft, match: [microsoft]}
-  - {name: Amazon, match: [amazon]}
-  - {name: Meta, match: [meta, facebook]}
-  - {name: Netflix, match: [netflix]}
-  - {name: Uber, match: [uber]}
-  - {name: Shopify, match: [shopify]}
-  - {name: GitHub, match: [github]}
+watchlist: []   # instant-alert override per brand removed: any company that matches your skills can alert
 
 # After a program alerts once, stay quiet for this many days.
 program_cooldown_days: 30
