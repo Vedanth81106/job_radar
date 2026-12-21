@@ -10,7 +10,6 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
-  issues: write
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -46,17 +45,6 @@ jobs:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
         run: python agent.py ${{ github.event.inputs.command || 'scan' }}
-      - name: Post alert as GitHub issue
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ -f out/alert.md ]; then
-            gh issue create --title "$(cat out/alert_title.txt)" --body-file out/alert.md
-          fi
-          if [ -f out/alert_program.md ]; then
-            gh issue create --title "$(cat out/alert_program_title.txt)" --body-file out/alert_program.md
-          fi
       - name: Save state
         run: |
           git config user.name "job-radar-bot"

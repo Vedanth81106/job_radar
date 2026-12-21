@@ -17,8 +17,8 @@ from programs import check_programs, discover
 from collectors import (check_url, collect_all, greenhouse_detail, interndoor_detail, learn_source, linkedin_detail, parse_pay,
                         workday_key)
 from notify import (alert_email, digest_email, digest_push_text, push, send_email, send_telegram,
-                    send_whatsapp, telegram_job_text, alert_markdown, digest_markdown, program_email,
-                    program_markdown, program_push_text, fmt_dt, opportunities_markdown)
+                    send_whatsapp, telegram_job_text, digest_markdown, program_email,
+                    program_push_text, fmt_dt, opportunities_markdown)
 from scoring import (heuristic_score, is_elite, llm_enrich, passes_batch, passes_filters, passes_pay,
                      passes_remote, passes_title_rules, is_offtrack, watch_name)
 
@@ -128,8 +128,6 @@ def scan(cfg, state, news=True, light=False):
                 r["status"] = "open"
                 r.pop("closed_at", None)
         state["fix_interndoor_closed"] = True
-    for f in (ROOT / "out").glob("alert*"):
-        f.unlink()
     profile, acfg = cfg["profile"], cfg["alerts"]
     kw = {"light": True} if light else {}
     if state.get("learned"):
@@ -250,10 +248,6 @@ def scan(cfg, state, news=True, light=False):
         push(gap_note)
     if prog_alerts:
         send_email(*program_email(prog_alerts))
-        title, body = program_markdown(prog_alerts)  # picked up by the workflow -> GitHub issue
-        (ROOT / "out").mkdir(exist_ok=True)
-        (ROOT / "out" / "alert_program_title.txt").write_text(title, encoding="utf-8")
-        (ROOT / "out" / "alert_program.md").write_text(body, encoding="utf-8")
         for a in prog_alerts:
             push(program_push_text(a))
 
@@ -261,10 +255,6 @@ def scan(cfg, state, news=True, light=False):
         print(f"First run: baseline saved ({len(state['jobs'])} matches). No instant alerts; see the daily digest.")
     elif new_jobs or watch_changes:
         send_email(*alert_email(new_jobs, watch_changes))
-        title, body = alert_markdown(new_jobs, watch_changes)  # picked up by the workflow -> GitHub issue
-        (ROOT / "out").mkdir(exist_ok=True)
-        (ROOT / "out" / "alert_title.txt").write_text(title, encoding="utf-8")
-        (ROOT / "out" / "alert.md").write_text(body, encoding="utf-8")
         for j in sorted(new_jobs, key=lambda x: -x["score"])[:10]:
             push(telegram_job_text(j))
         for c in watch_changes:
@@ -390,8 +380,6 @@ def digest(cfg, state):
     rdir = ROOT / "reports"
     rdir.mkdir(exist_ok=True)
     (rdir / "latest.md").write_text(md, encoding="utf-8")
-    issue_md = md if len(md) < 60000 else md[:60000] + "\n\n_(shortened for GitHub; full report in reports/latest.md)_"
-    (rdir / "issue.md").write_text(issue_md, encoding="utf-8")
     (rdir / "opportunities.md").write_text(opportunities_markdown(opps, date_str, women), encoding="utf-8")
     (rdir / f"{n.astimezone(IST).strftime('%Y-%m-%d')}.md").write_text(md, encoding="utf-8")
     for old in sorted(rdir.glob("20*.md"))[:-14]:  # keep the last 14 days
@@ -423,27 +411,6 @@ def opportunity_sections(cfg, month):
 # ---------------------------------------------------------------------------------------------
 # LOOP MODE: one long-running job that scans every few minutes (instead of waiting for GitHub's unreliable timer).
 # ---------------------------------------------------------------------------------------------
-def post_issues():
-    """Turn alert files into GitHub issues (works where the gh CLI and GH_TOKEN exist, i.e. inside Actions)."""
-    out = ROOT / "out"
-    if not os.getenv("GH_TOKEN"):
-        return
-    for title_f, body_f in (("alert_title.txt", "alert.md"), ("alert_program_title.txt", "alert_program.md")):
-        t, b = out / title_f, out / body_f
-        if t.exists() and b.exists():
-            subprocess.run(["gh", "issue", "create", "--title", t.read_text(encoding="utf-8").strip(),
-                            "--body-file", str(b)], check=False, cwd=ROOT)
-            t.unlink()
-            b.unlink()
-
-
-def post_report_issue(date_str):
-    latest = ROOT / "reports" / "issue.md"
-    if os.getenv("GH_TOKEN") and latest.exists():
-        subprocess.run(["gh", "issue", "create", "--title", f"📋 Job Radar report {date_str}", "--body-file", str(latest)],
-                       check=False, cwd=ROOT)
-
-
 def git_sync(message):
     """Commit and push the saved state / reports so nothing is lost if the job is stopped."""
     def run(*a):
@@ -509,10 +476,8 @@ def loop(cfg, minutes=340, every=90, news_every=5, full_every=6, digest_hour=8, 
                 digest(cfg, state)
                 state["last_digest"] = ist.date().isoformat()
                 save_state(state)
-                post_report_issue(ist.strftime("%d %b %Y"))
             else:
                 save_state(state)
-            post_issues()
         except Exception as e:  # one bad round must never stop the loop
             print(f"[loop] round {i} failed: {type(e).__name__}: {str(e)[:150]}")
         i += 1

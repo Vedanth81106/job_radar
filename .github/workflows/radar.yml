@@ -10,7 +10,6 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
-  issues: write
   actions: write
 jobs:
   loop:
