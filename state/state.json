@@ -5,6 +5,7 @@
   "discoverdollar|aiengineerintern": "2026-12-19T19:55:37+00:00",
   "discoverdollar|analyticsaiengineerintern": "2026-12-19T19:55:37+00:00",
   "discoverdollar|dataanalysisintern": "2026-12-19T19:55:37+00:00",
+  "gevernova|researchinternelectricalsystems": "2026-12-21T05:42:19+00:00",
   "google|customerandpartnersolutionsengineeringinternbsmssummer2027english": "2026-12-19T19:55:37+00:00",
   "hpe|collegeintern": "2026-12-19T19:55:37+00:00",
   "hpe|phdresearchinternairesearchlab": "2026-12-19T19:55:37+00:00",
@@ -165,25 +166,50 @@
  "jobs": {
   "am:10627794": {
    "baseline": true,
+   "closed_at": "2026-12-21T05:59:06+00:00",
    "company": "Amazon",
    "deadline": "",
    "desc": "",
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-21T05:12:51+00:00",
+   "last_seen": "2026-12-21T05:45:16+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
    "reason": "",
    "score": 10,
    "src": "amazon",
-   "status": "open",
+   "status": "closed",
    "stipend_inr_month": null,
    "title": "SDE I Intern, Amazon University Talent Acquisition",
    "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
    "verifiable": true,
    "watch": "Amazon"
+  },
+  "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913": {
+   "apply_url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1?ref=interndoor",
+   "baseline": false,
+   "company": "GE Vernova",
+   "deadline": "",
+   "desc": "",
+   "elite": false,
+   "first_seen": "2026-12-21T05:42:19+00:00",
+   "id": "id:https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
+   "last_seen": "2026-12-21T05:59:06+00:00",
+   "location": "Bengaluru",
+   "posted": "2026-12-21T00:00:00+00:00",
+   "posted_kind": "listed",
+   "reason": "",
+   "role_from_desc": true,
+   "score": 4,
+   "src": "interndoor",
+   "status": "open",
+   "stipend_inr_month": null,
+   "title": "Research Intern - Electrical Systems",
+   "url": "https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913",
+   "verifiable": false,
+   "watch": ""
   },
   "id:https://interndoor.com/jobs/teradata-cao-innovation-and-automation-intern-4502968415": {
    "apply_url": "https://www.linkedin.com/jobs/view/4502968415/",
@@ -559,6 +585,17 @@
   }
  },
  "last_digest": "2026-12-21",
+ "learned": {
+  "ashby": [],
+  "greenhouse": [],
+  "lever": [],
+  "workday": [
+   {
+    "name": "GE Vernova",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
+   }
+  ]
+ },
  "programs": {
   "AWS Winter Hacks (Bharat Builds Tour, fast-track Amazon interviews)": {
    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
@@ -651,7 +688,7 @@
    "pages": {}
   },
   "Flipkart Runway": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -700,7 +737,7 @@
    "pages": {}
   },
   "Google WE Program (TalentSprint, women engineers)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {
@@ -721,7 +758,8 @@
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQWU2a1Mtdzl3LW1XaTQwajRGS2hqWFVRSmFYR001SG5ad3B3aVE1b3NqTnkyWkNvNmVJYm9HYzVxdlJtazdwVlVDME9qQVgxWWYtd0poTU1nSzV4TWlPd2tIZ0lQQnF5aVN4RGk0WFctZnFCNi1nRGJqZUhGZnNVZVFwN0E5MU80VHg0bTdjbXpaQQ?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkJWZ0FUOTlwWGM3SjRxejkyUHlxSjNmQUVhX1MxU3Y5NVE2Wl9uZ1hSeGFKc2lqeTZmZ0xQdTllNFZwWnlrejJCQjFuamV4X1c1Y29Xc25vWnN2c0lLclRkb3JVQnlRWEpTZE52dFdQS1hRN0R5NEpVekZDOF9wek83SVdWa2tCakJneFA0SEhyeTNmVlhr?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5VTAydTg5MV84SGxWUU1xbzhLQTNIMjJjdW9kMEE3VDFnSnBZOXRnQkJzNlhadGpoQmRsR3ZSV3lJZnZZWVVNUVBkREpQeHl3ZWlWNS1IenVId01CTTE3WlN0UTM4N3ZjWHFQTkFUUmFXelJlWTh1bG5PcG5GWlk?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnRIanpORjVDVEFZMVVHTmxHVWI1VTBHc09wYllaTEpnX2dNY2VsTjFHLUk2enl0R0VFMDNxOVNUY1hiclVXS1BoTUpzTWtONXV2bXdNYWZTQWYyalhlbDJleXRHRUgta0RIaEE5dkZkYmhBV1ZwM2NSbHVxVjRscUNieXU5T1lNVGU0RGRCVQ?oc=5"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnRIanpORjVDVEFZMVVHTmxHVWI1VTBHc09wYllaTEpnX2dNY2VsTjFHLUk2enl0R0VFMDNxOVNUY1hiclVXS1BoTUpzTWtONXV2bXdNYWZTQWYyalhlbDJleXRHRUgta0RIaEE5dkZkYmhBV1ZwM2NSbHVxVjRscUNieXU5T1lNVGU0RGRCVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMWN6eGZ2bFFPcldNWEk4eVZGRHRlX1RVOElpYzlvd0ZpVzNKRkJUclJGT3RkS01ELUpaamtpQUhjS3RHVVFfMGE5YWhNYk04VzR1eVBDRDh4amZYdC15MllFb00yZHd5aDFSM0Z2c1dkSnhJT1VNdUZvQ2J2Mm8zRnBlTkE4SC1SWnJKZW85TGxkNXRpV1lPVg?oc=5"
    ],
    "pages": {}
   },
@@ -814,13 +852,15 @@
    "pages": {}
   },
   "Salesforce AI Challenge": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
-   "news_seen": [],
+   "news_seen": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXh0YXNrS1Uzemw5c2VKQ290OVJ4WmdvRHRfWml2WThWUFJSMHpqcXJNTG53MHowTW9KZWc0ZUxvMC1OV0hHOXhCTHl1bmRfNnlicWw4Qm9LSUhXTEY5ajJQN1ZwQkhIN0NodUJKWDAxZW50UnJWUHpYUTNSWl9iSDQwU2hCODVtSXAzamlXZ2JDczd5TWczSnZ5MEVXS1VvUGI4YTNDaXkwSzhXQWgxZzhKcjJpd9IBuwFBVV95cUxOenkwZ2ZvZENmVEN4U3lJYkx5UVFTVEJvTFNqWUN0MHhsMFhFbnBMeUp1WTZMQkNiM2pwVEVBaXlmalp2aGVPRXdTcUstaVBLdlhsSFFkbmZfcXJxWnczYl9qaWlEMjM2SlhJTWlRWndQT1hoMVJoUld0ZWlQWlV0T3NybW1DX0pOTFNDUGVSVzQ5SzVqRDRoS2p1UGQ5UHh4YXVUaGhwTjhoVk81cmlEUFhfTjhsNEEwX2t3?oc=5"
+   ],
    "pages": {}
   },
   "Salesforce Futureforce internships (India)": {
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -850,7 +890,7 @@
    "pages": {}
   },
   "Uber internship (India)": {
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "init": true,
    "news_seen": [],
    "pages": {}
@@ -986,7 +1026,11 @@
   "2026-12-21T03:36:29+00:00",
   "2026-12-21T04:09:00+00:00",
   "2026-12-21T04:40:58+00:00",
-  "2026-12-21T05:12:51+00:00"
+  "2026-12-21T05:12:51+00:00",
+  "2026-12-21T05:42:19+00:00",
+  "2026-12-21T05:43:46+00:00",
+  "2026-12-21T05:45:16+00:00",
+  "2026-12-21T05:59:06+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -1021,8 +1065,8 @@
   },
   "amazon": {
    "capped": false,
-   "fetched": 534,
-   "note": "'intern' form 1: 4; 'internship' form 1: 285; 'software development engineer' form 1: 215; 'SDE' form 1: 100; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
+   "fetched": 533,
+   "note": "'intern' form 1: 3; 'internship' form 1: 284; 'software development engineer' form 1: 214; 'SDE' form 1: 99; 'university graduate 2027' form 4: 165; 'applied scientist' form 1: 65"
   },
   "gh:airbnb": {
    "capped": false,
