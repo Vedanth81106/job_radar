@@ -160,10 +160,6 @@
    "count": 126,
    "error": "ValueError: no listings (feed address changed?)"
   },
-  "linkedin": {
-   "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 16,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -217,7 +213,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T14:09:55+00:00",
+   "last_seen": "2026-12-22T14:12:55+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1297,8 +1293,6 @@
   "li:4503104844": "2026-12-22T06:42:31+00:00"
  },
  "scan_log": [
-  "2026-12-22T06:17:01+00:00",
-  "2026-12-22T06:18:31+00:00",
   "2026-12-22T06:20:01+00:00",
   "2026-12-22T06:21:31+00:00",
   "2026-12-22T06:23:01+00:00",
@@ -1596,7 +1590,9 @@
   "2026-12-22T14:05:25+00:00",
   "2026-12-22T14:06:55+00:00",
   "2026-12-22T14:08:25+00:00",
-  "2026-12-22T14:09:55+00:00"
+  "2026-12-22T14:09:55+00:00",
+  "2026-12-22T14:11:25+00:00",
+  "2026-12-22T14:12:55+00:00"
  ],
  "source_stats": {
   "ab:linear": {
