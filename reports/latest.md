@@ -1,7 +1,7 @@
 @Vedanth81106
 
 # Job Radar daily report - 22 Dec 2026
-**16 companies** hiring interns · 30 open roles · 5 new in 24h · 1 closed in 24h
+**15 companies** hiring interns · 28 open roles · 5 new in 24h · 3 closed in 24h
 
 ## New in the last 24 hours
 - [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) · ×2 listings - Cloudsek · Bengaluru, Karnataka, India · **5/10**
@@ -15,7 +15,7 @@
 - [Research Intern - Electrical Systems](https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1?ref=interndoor) · [listing](https://interndoor.com/jobs/ge-vernova-research-intern-electrical-systems-ats-workday-gevernova-wd5-vernova-externalsite-r5053913) - GE Vernova · Bengaluru · **4/10**
   - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 11:12 AM IST
 
-## 🏢 Companies hiring interns right now (16)
+## 🏢 Companies hiring interns right now (15)
 
 <details><summary><b>Palantir</b> (8)</summary>
 
@@ -38,10 +38,17 @@
 
 </details>
 
-<details><summary><b>Discover Dollar</b> (3)</summary>
+<details><summary><b>Cloudsek</b> (2)</summary>
 
-- [AI Engineer Intern](https://discoverdollar.keka.com/careers/jobdetails/155175) - Discover Dollar · Bangalore, India · **6/10**
-  - 🕒 posted 06 Aug 2026 · detected 20 Dec 2026, 01:25 AM IST
+- [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) - Cloudsek · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 last updated 27 Nov 2026, 04:52 PM IST · detected 21 Dec 2026, 02:49 PM IST
+- [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) · ×2 listings - Cloudsek · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 last updated 21 Dec 2026, 01:47 PM IST · detected 21 Dec 2026, 02:49 PM IST
+
+</details>
+
+<details><summary><b>Discover Dollar</b> (2)</summary>
+
 - [Analytics/AI Engineer Intern](https://discoverdollar.keka.com/careers/jobdetails/91847) - Discover Dollar · Bangalore · **6/10**
   - 🕒 posted 21 Jul 2026 · detected 20 Dec 2026, 01:25 AM IST
 - [Data Analysis Intern](https://discoverdollar.keka.com/careers/jobdetails/125740) - Discover Dollar · Bangalore, India, Mangaluru, India · **4/10**
@@ -116,11 +123,10 @@
 
 </details>
 
-<details><summary><b>Google</b> (1)</summary>
+<details><summary><b>Micron Technology</b> (1)</summary>
 
-- [🔥 Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) - Google · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 10 Dec 2026 · detected 20 Dec 2026, 01:25 AM IST
-  - 🤝 [your connections at Google](https://www.linkedin.com/search/results/people/?keywords=Google&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Google&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
+- [Automation Intern](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Sanand---303A---ATSSDMOD-India/Automation-Intern-Engineer_JR107412?ref=interndoor) · [listing](https://interndoor.com/jobs/micron-technology-automation-intern-engineer-ats-workday-micron-wd1-external-jr107412) - Micron Technology · Sanand - 303A - AT/SSD/MOD, India · **5/10**
+  - 🕒 posted 21 Dec 2026, 05:30 AM IST · detected 21 Dec 2026, 04:24 PM IST
 
 </details>
 
@@ -168,34 +174,39 @@
 _0 more programs open later in the year; see the full list._
 
 ## Closed since yesterday
+- [AI Engineer Intern](https://discoverdollar.keka.com/careers/jobdetails/155175) - Discover Dollar · Bangalore, India · **6/10**
+  - 🕒 posted 06 Aug 2026 · detected 20 Dec 2026, 01:25 AM IST
 - [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) - CloudSEK · Bengaluru, Karnataka, India · **4/10**
   - 🕒 posted 27 Nov 2026 · detected 20 Dec 2026, 01:25 AM IST
+- [🔥 Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) - Google · Bengaluru, Karnataka, India · **5/10**
+  - 🕒 posted 10 Dec 2026 · detected 20 Dec 2026, 01:25 AM IST
+  - 🤝 [your connections at Google](https://www.linkedin.com/search/results/people/?keywords=Google&origin=FACETED_SEARCH&network=%5B%22F%22%5D) · [2nd-degree](https://www.linkedin.com/search/results/people/?keywords=Google&origin=FACETED_SEARCH&network=%5B%22S%22%5D)
 
 <details><summary><b>📡 What the radar read this run</b></summary>
 
 - `amazon`: 377 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 290; 'software development engineer' form 1: 219; 'SDE' form 1: 100; 'devops engineer intern' form 4: 2; 'applied scientist' form 1: 66)
 - `indeed`: 0 postings read, 0 match you
 - `interndoor`: 50 postings read, 5 match you
-- `internscan`: 20 postings read, 13 match you
+- `internscan`: 19 postings read, 11 match you
 - `internshala`: 0 postings read, 0 match you
-- `linkedin`: 2 postings read, 0 match you
+- `linkedin`: 7 postings read, 0 match you
 - `wd:salesforce/External_Career_Site`: 73 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 13) (list cut off at the page limit)
 - `wellfound`: 0 postings read, 0 match you
 - `company boards (Greenhouse / Lever / Ashby)`: 39 read fine, 10 match you
-- `scan timing`: 262 scans in the last 24h, longest gap 3h 15m (the radar loop aims for one every 5 minutes)
+- `scan timing`: 261 scans in the last 24h, longest gap 3h 15m (the radar loop aims for one every 5 minutes)
 - `learned boards`: 2 company boards found from InternDoor apply links and now read directly: cloudsek, Carelon Global Solutions India
 
 </details>
 
 ## Source problems (check slug / network)
-- `atlassian`: ValueError: no listings (feed address changed?) (x52)
-- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x35)
-- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x10)
-- `wd:elevancehealth/carelonglobal_in`: HTTPError: 429 Client Error: Too Many Requests for url: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/e (x8)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x52)
-- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x6)
-- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x6)
-- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x6)
-- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x44)
-- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x44)
-- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x11)
+- `atlassian`: ValueError: no listings (feed address changed?) (x53)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x36)
+- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x11)
+- `wd:elevancehealth/carelonglobal_in`: HTTPError: 429 Client Error: Too Many Requests for url: https://elevancehealth.wd1.myworkdayjobs.com/wday/cxs/e (x9)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x53)
+- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x7)
+- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x7)
+- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x7)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x45)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x45)
+- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x12)
