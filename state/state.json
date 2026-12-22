@@ -212,7 +212,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-22T02:48:07+00:00",
+   "last_seen": "2026-12-22T02:51:07+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -281,7 +281,7 @@
    "first_seen": "2026-12-21T22:21:07+00:00",
    "id": "id:https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828",
    "last_checked": "2026-12-22T02:30:24+00:00",
-   "last_seen": "2026-12-22T02:48:07+00:00",
+   "last_seen": "2026-12-22T02:51:07+00:00",
    "location": "IND-KA-Bengaluru, Bagmane Solarium City",
    "posted": "2026-12-22T00:00:00+00:00",
    "posted_kind": "listed",
@@ -1294,8 +1294,6 @@
   "is:https://job-boards.greenhouse.io/cloudsek/jobs/6272366004": "2026-12-19T19:55:37+00:00"
  },
  "scan_log": [
-  "2026-12-20T17:54:49+00:00",
-  "2026-12-20T17:56:16+00:00",
   "2026-12-20T19:22:58+00:00",
   "2026-12-20T19:25:02+00:00",
   "2026-12-20T19:26:28+00:00",
@@ -1593,7 +1591,9 @@
   "2026-12-22T02:43:37+00:00",
   "2026-12-22T02:45:07+00:00",
   "2026-12-22T02:46:37+00:00",
-  "2026-12-22T02:48:07+00:00"
+  "2026-12-22T02:48:07+00:00",
+  "2026-12-22T02:49:37+00:00",
+  "2026-12-22T02:51:07+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -1793,7 +1793,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 2,
+   "fetched": 4,
    "note": ""
   },
   "lv:cred": {
