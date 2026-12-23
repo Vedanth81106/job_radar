@@ -174,52 +174,56 @@
  },
  "failures": {
   "atlassian": {
-   "count": 321,
+   "count": 323,
    "error": "ValueError: no listings (feed address changed?)"
   },
-  "linkedin": {
+  "indeed": {
    "count": 1,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
+   "error": "ValueError: indeed needs a ScrapeOps proxy key: set SCRAPEOPS_API_KEY (free plan at scrapeops.io)"
   },
   "wd:adobe/external_experienced": {
-   "count": 52,
+   "count": 54,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
   },
   "wd:cisco/Cisco_Careers": {
-   "count": 5,
+   "count": 7,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc"
   },
   "wd:hpe/Jobsathpe": {
-   "count": 219,
+   "count": 221,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
   },
   "wd:intel/External": {
-   "count": 48,
+   "count": 50,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte"
   },
   "wd:mastercard/Campus": {
-   "count": 4,
+   "count": 6,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:mastercard/CorporateCareers": {
-   "count": 64,
+   "count": 66,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste"
   },
   "wd:nvidia/NVIDIAExternalCareerSite": {
-   "count": 58,
+   "count": 60,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV"
   },
   "wd:paypal/jobs": {
-   "count": 15,
+   "count": 17,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo"
   },
   "wd:visa/Visa": {
-   "count": 58,
+   "count": 60,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j"
   },
   "wd:visa/Visa_Talent_Portal": {
-   "count": 3,
+   "count": 5,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T"
+  },
+  "wellfound": {
+   "count": 1,
+   "error": "ValueError: wellfound needs a ScrapeOps proxy key: set SCRAPEOPS_API_KEY (free plan at scrapeops.io)"
   }
  },
  "fix_interndoor_closed": true,
@@ -234,7 +238,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-23T21:06:55+00:00",
+   "last_seen": "2026-12-23T21:27:55+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -256,7 +260,7 @@
    "elite": false,
    "first_seen": "2026-12-21T09:19:13+00:00",
    "id": "gh:cloudsek:6115382004",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-11-27T06:22:25-05:00",
    "posted_kind": "updated",
@@ -278,7 +282,7 @@
    "elite": false,
    "first_seen": "2026-12-21T09:19:13+00:00",
    "id": "gh:cloudsek:6251277004",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Bengaluru, Karnataka, India",
    "posted": "2026-12-21T03:17:41-05:00",
    "posted_kind": "updated",
@@ -456,7 +460,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://apply.careers.microsoft.com/careers/job/1970393556917519",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "India, Multiple Locations, Multiple Locations",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -479,7 +483,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1191423",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-11-12",
    "posted_kind": "posted",
@@ -502,7 +506,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.hpe.com/us/en/job/1211843",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Bengaluru, Karn\u0101taka, 560048, Bengaluru, Karn\u0101taka, India",
    "posted": "2026-09-01",
    "posted_kind": "posted",
@@ -525,7 +529,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Bangalore, India, Hyderabad, Telang\u0101na, India",
    "posted": "2026-09-09",
    "posted_kind": "posted",
@@ -548,7 +552,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Hyderabad, Telang\u0101na, India",
    "posted": "2026-12-10",
    "posted_kind": "posted",
@@ -571,7 +575,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/125740",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Bangalore, India, Mangaluru, India",
    "posted": "2026-09-17",
    "posted_kind": "posted",
@@ -618,7 +622,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://discoverdollar.keka.com/careers/jobdetails/91847",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Bangalore",
    "posted": "2026-07-21",
    "posted_kind": "posted",
@@ -665,7 +669,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "2 Locations, Bangalore Karnataka India",
    "posted": "2026-11-10",
    "posted_kind": "posted",
@@ -688,7 +692,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -711,7 +715,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Pune - Tower 6, Pune, Tower 6",
    "posted": "2026-12-16",
    "posted_kind": "posted",
@@ -734,7 +738,7 @@
    "elite": false,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "is:https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "IN KA BANGALORE Home Office Building 10",
    "posted": "2026-11-11",
    "posted_kind": "posted",
@@ -1057,7 +1061,7 @@
    "elite": false,
    "first_seen": "2026-12-21T21:12:07+00:00",
    "id": "lv:palantir:26e23f5d-083b-45aa-b223-1a6e43d960bf",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "London, United Kingdom",
    "posted": "2021-07-01T22:17:59+00:00",
    "posted_kind": "posted",
@@ -1079,7 +1083,7 @@
    "elite": false,
    "first_seen": "2026-12-21T21:12:07+00:00",
    "id": "lv:palantir:2ad0ab10-34c3-410d-883b-8052864a95cd",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Seoul, South Korea",
    "posted": "2026-08-10T13:49:27+00:00",
    "posted_kind": "posted",
@@ -1101,7 +1105,7 @@
    "elite": false,
    "first_seen": "2026-12-21T21:12:07+00:00",
    "id": "lv:palantir:373367a9-3160-49d8-b7af-2efec062fad1",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Seattle, WA",
    "posted": "2025-06-26T20:05:13+00:00",
    "posted_kind": "posted",
@@ -1123,7 +1127,7 @@
    "elite": false,
    "first_seen": "2026-12-21T21:12:07+00:00",
    "id": "lv:palantir:37964982-9b4c-471e-a1d8-fb8f45d7f116",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "New York, NY",
    "posted": "2025-06-26T20:04:34+00:00",
    "posted_kind": "posted",
@@ -1145,7 +1149,7 @@
    "elite": false,
    "first_seen": "2026-12-21T21:12:07+00:00",
    "id": "lv:palantir:3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "Washington, D.C.",
    "posted": "2025-08-19T09:41:27+00:00",
    "posted_kind": "posted",
@@ -1167,7 +1171,7 @@
    "elite": false,
    "first_seen": "2026-12-21T21:12:07+00:00",
    "id": "lv:palantir:3e59369e-1392-42f2-8d03-86648e87e963",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "London, United Kingdom",
    "posted": "2026-10-19T23:50:13+00:00",
    "posted_kind": "posted",
@@ -1189,7 +1193,7 @@
    "elite": false,
    "first_seen": "2026-12-21T21:12:07+00:00",
    "id": "lv:palantir:da774f81-c98c-4dcf-9b9c-949fd7d90a13",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "New York, NY",
    "posted": "2026-10-19T23:47:38+00:00",
    "posted_kind": "posted",
@@ -1211,7 +1215,7 @@
    "elite": false,
    "first_seen": "2026-12-21T21:12:07+00:00",
    "id": "lv:palantir:fd3603a9-7016-45c6-9c8d-04c9279ab85e",
-   "last_seen": "2026-12-23T21:03:55+00:00",
+   "last_seen": "2026-12-23T21:21:55+00:00",
    "location": "London, United Kingdom",
    "posted": "2025-06-26T15:15:08+00:00",
    "posted_kind": "posted",
@@ -1590,20 +1594,6 @@
   "li:4503104844": "2026-12-22T06:42:31+00:00"
  },
  "scan_log": [
-  "2026-12-23T13:14:02+00:00",
-  "2026-12-23T13:15:32+00:00",
-  "2026-12-23T13:17:02+00:00",
-  "2026-12-23T13:18:32+00:00",
-  "2026-12-23T13:20:02+00:00",
-  "2026-12-23T13:21:32+00:00",
-  "2026-12-23T13:23:02+00:00",
-  "2026-12-23T13:24:32+00:00",
-  "2026-12-23T13:26:02+00:00",
-  "2026-12-23T13:27:32+00:00",
-  "2026-12-23T13:29:02+00:00",
-  "2026-12-23T13:30:32+00:00",
-  "2026-12-23T13:32:02+00:00",
-  "2026-12-23T13:33:32+00:00",
   "2026-12-23T13:35:02+00:00",
   "2026-12-23T13:36:32+00:00",
   "2026-12-23T13:38:02+00:00",
@@ -1889,7 +1879,21 @@
   "2026-12-23T21:02:25+00:00",
   "2026-12-23T21:03:55+00:00",
   "2026-12-23T21:05:25+00:00",
-  "2026-12-23T21:06:55+00:00"
+  "2026-12-23T21:06:55+00:00",
+  "2026-12-23T21:08:25+00:00",
+  "2026-12-23T21:09:55+00:00",
+  "2026-12-23T21:11:25+00:00",
+  "2026-12-23T21:12:55+00:00",
+  "2026-12-23T21:14:25+00:00",
+  "2026-12-23T21:15:55+00:00",
+  "2026-12-23T21:17:25+00:00",
+  "2026-12-23T21:18:55+00:00",
+  "2026-12-23T21:20:25+00:00",
+  "2026-12-23T21:21:55+00:00",
+  "2026-12-23T21:23:25+00:00",
+  "2026-12-23T21:24:55+00:00",
+  "2026-12-23T21:26:25+00:00",
+  "2026-12-23T21:27:55+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -1904,7 +1908,7 @@
   },
   "ab:openai": {
    "capped": false,
-   "fetched": 887,
+   "fetched": 888,
    "note": ""
   },
   "ab:ramp": {
@@ -2014,7 +2018,7 @@
   },
   "gh:okta": {
    "capped": false,
-   "fetched": 328,
+   "fetched": 327,
    "note": ""
   },
   "gh:pinterest": {
@@ -2067,11 +2071,6 @@
    "fetched": 0,
    "note": ""
   },
-  "indeed": {
-   "capped": false,
-   "fetched": 0,
-   "note": ""
-  },
   "interndoor": {
    "capped": false,
    "fetched": 50,
@@ -2089,7 +2088,7 @@
   },
   "linkedin": {
    "capped": false,
-   "fetched": 10,
+   "fetched": 0,
    "note": ""
   },
   "lv:cred": {
@@ -2121,11 +2120,6 @@
    "capped": true,
    "fetched": 68,
    "note": "searches: 'intern india' 60, 'intern bangalore' 8"
-  },
-  "wellfound": {
-   "capped": false,
-   "fetched": 0,
-   "note": ""
   }
  },
  "sources_seen": [
