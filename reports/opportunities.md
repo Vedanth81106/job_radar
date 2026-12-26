@@ -1,4 +1,4 @@
-# Internship opportunity tracker - 25 Dec 2026
+# Internship opportunity tracker - 26 Dec 2026
 Tier A = best-paying employers. 'confirmed' = seen on a recent edition; 'typical' = usual pattern, check the official page.
 
 ## Check / apply now

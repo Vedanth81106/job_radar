@@ -1,11 +1,10 @@
 @Vedanth81106
 
-# Job Radar daily report - 25 Dec 2026
-**17 companies** hiring interns · 39 open roles · 1 new in 24h · 1 closed in 24h
+# Job Radar daily report - 26 Dec 2026
+**17 companies** hiring interns · 39 open roles · 0 new in 24h · 0 closed in 24h
 
 ## New in the last 24 hours
-- [Mobile Application Developer Internship (Remote)](https://www.linkedin.com/jobs/view/4505210306) - ZOVU · New York, NY · **6/10**
-  - 🕒 posted 24 Dec 2026, 10:07 PM IST · detected 24 Dec 2026, 10:10 PM IST · 🔔 alert sent 24 Dec 2026, 10:10 PM IST
+_Nothing new._
 
 ## 🏢 Companies hiring interns right now (17)
 
@@ -181,35 +180,31 @@
 
 _0 more programs open later in the year; see the full list._
 
-## Closed since yesterday
-- [Apprentice Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896/?source=interndoor&ref=interndoor) · [listing](https://interndoor.com/jobs/philips-apprentice-software-intern-4504060416) - Philips · Bengaluru, Karnataka, India · **5/10**
-  - 🕒 posted 21 Dec 2026, 11:44 PM IST · detected 22 Dec 2026, 12:11 AM IST
-
 <details><summary><b>📡 What the radar read this run</b></summary>
 
-- `amazon`: 368 postings read, 1 match you ('intern' form 1: 3; 'internship' form 1: 282; 'software development engineer' form 1: 213; 'SDE' form 1: 99; 'devops engineer intern' form 4: 2; 'applied scientist' form 1: 67)
+- `amazon`: 364 postings read, 1 match you ('intern' form 1: 3; 'internship' form 1: 278; 'software development engineer' form 1: 211; 'SDE' form 1: 99; 'devops engineer intern' form 4: 2; 'applied scientist' form 1: 67)
 - `indeed`: 0 postings read, 0 match you
 - `interndoor`: 50 postings read, 3 match you
 - `internscan`: 19 postings read, 11 match you
 - `internshala`: 0 postings read, 0 match you
-- `linkedin`: 1 postings read, 13 match you
-- `wd:cisco/Cisco_Careers`: 12 postings read, 0 match you (searches: 'intern india' 9, 'intern bangalore' 3)
-- `wd:intel/External`: 21 postings read, 0 match you (searches: 'intern india' 21, 'intern bangalore' 0)
-- `wd:mastercard/CorporateCareers`: 33 postings read, 0 match you (searches: 'intern india' 33, 'intern bangalore' 0)
-- `wd:nvidia/NVIDIAExternalCareerSite`: 61 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 1) (list cut off at the page limit)
-- `wd:salesforce/External_Career_Site`: 67 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 7) (list cut off at the page limit)
-- `wd:visa/Visa_Talent_Portal`: 2 postings read, 0 match you (searches: 'intern india' 2, 'intern bangalore' 0)
+- `linkedin`: 0 postings read, 13 match you
+- `wd:salesforce/External_Career_Site`: 66 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 6) (list cut off at the page limit)
 - `wellfound`: 0 postings read, 0 match you
 - `company boards (Greenhouse / Lever / Ashby)`: 39 read fine, 10 match you
 - `scan timing`: 300 scans in the last 24h, longest gap 0h 25m (the radar loop aims for one every 5 minutes)
-- `alert speed`: 1 alerts in 24h: median 2 min after posting, slowest 2 min (target: under 15)
 - `learned boards`: 1 company boards found from InternDoor apply links and now read directly: cloudsek
 
 </details>
 
 ## Source problems (check slug / network)
-- `atlassian`: ValueError: no listings (feed address changed?) (x507)
-- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x6)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x405)
-- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x11)
-- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x6)
+- `atlassian`: ValueError: no listings (feed address changed?) (x660)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x5)
+- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x5)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x103)
+- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x36)
+- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x35)
+- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x86)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x74)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x78)
+- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x79)
+- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x5)
