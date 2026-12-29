@@ -1,15 +1,11 @@
 @Vedanth81106
 
-# Job Radar daily report - 28 Dec 2026
-**20 companies** hiring interns · 45 open roles · 3 new in 24h · 0 closed in 24h
+# Job Radar daily report - 29 Dec 2026
+**20 companies** hiring interns · 46 open roles · 1 new in 24h · 1 closed in 24h
 
 ## New in the last 24 hours
-- [Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start](https://www.linkedin.com/jobs/view/4474562047) · ×2 listings - ByteDance · San Jose, CA · **6/10**
-  - 🕒 posted 27 Dec 2026, 03:43 PM IST · detected 27 Dec 2026, 03:51 PM IST
-- [Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start](https://www.linkedin.com/jobs/view/4475042972) - ByteDance · Seattle, WA · **6/10**
-  - 🕒 posted 27 Dec 2026, 03:44 PM IST · detected 27 Dec 2026, 03:51 PM IST
-- [Universal Music Group 2027 Summer Internship Program: Global Technology Opportunities: (Multiple Locations: CA, NY, TN)](https://www.linkedin.com/jobs/view/4504170357) - Universal Music Group · Santa Monica, CA · **5/10**
-  - 🕒 posted 27 Dec 2026, 09:28 PM IST · detected 27 Dec 2026, 09:29 PM IST
+- [Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer](https://www.linkedin.com/jobs/view/4475066089) - ByteDance · Seattle, WA · **6/10**
+  - 🕒 posted 28 Dec 2026, 03:19 PM IST · detected 28 Dec 2026, 03:19 PM IST · 🔔 alert sent 28 Dec 2026, 03:19 PM IST
 
 ## 🏢 Companies hiring interns right now (20)
 
@@ -59,7 +55,7 @@
 
 </details>
 
-<details><summary><b>ByteDance</b> (4)</summary>
+<details><summary><b>ByteDance</b> (5)</summary>
 
 - [Software Engineer intern (Global Traffic Architecture) - 2027 Summer](https://www.linkedin.com/jobs/view/4474545813) - ByteDance · San Jose, CA · **7/10**
   - 🕒 posted 26 Dec 2026, 03:48 PM IST · detected 26 Dec 2026, 04:01 PM IST · 🔔 alert sent 26 Dec 2026, 04:01 PM IST
@@ -69,6 +65,8 @@
   - 🕒 posted 27 Dec 2026, 03:43 PM IST · detected 27 Dec 2026, 03:51 PM IST
 - [Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start](https://www.linkedin.com/jobs/view/4475042972) - ByteDance · Seattle, WA · **6/10**
   - 🕒 posted 27 Dec 2026, 03:44 PM IST · detected 27 Dec 2026, 03:51 PM IST
+- [Software Engineer Intern (Distributed NoSQL Database Systems) - 2027 Summer](https://www.linkedin.com/jobs/view/4475066089) - ByteDance · Seattle, WA · **6/10**
+  - 🕒 posted 28 Dec 2026, 03:19 PM IST · detected 28 Dec 2026, 03:19 PM IST · 🔔 alert sent 28 Dec 2026, 03:19 PM IST
 
 </details>
 
@@ -212,31 +210,34 @@
 
 _0 more programs open later in the year; see the full list._
 
+## Closed since yesterday
+- [Technology Intern](https://elevancehealth.wd1.myworkdayjobs.com/en-US/carelonglobal_in/job/IND-KA-Bengaluru-Bagmane-Solarium-City/Intern---Technology--IND-_JR215071?ref=interndoor) · [listing](https://interndoor.com/jobs/carelon-global-solutions-india-intern-technology-ind-ats-workday-elevancehealth-wd1-carelonglobal-in-jr205828) - Carelon Global Solutions India · IND-KA-Bengaluru, Bagmane Solarium City · **4/10**
+  - 🕒 posted 22 Dec 2026, 05:30 AM IST · detected 22 Dec 2026, 03:51 AM IST
+
 <details><summary><b>📡 What the radar read this run</b></summary>
 
-- `amazon`: 360 postings read, 1 match you ('intern' form 1: 3; 'internship' form 1: 274; 'software development engineer' form 1: 209; 'SDE' form 1: 97; 'devops engineer intern' form 4: 2; 'applied scientist' form 1: 67)
+- `amazon`: 364 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 277; 'software development engineer' form 1: 211; 'SDE' form 1: 96; 'devops engineer intern' form 4: 2; 'applied scientist' form 1: 68)
 - `indeed`: 0 postings read, 0 match you
 - `interndoor`: 50 postings read, 3 match you
 - `internscan`: 19 postings read, 11 match you
 - `internshala`: 0 postings read, 0 match you
-- `linkedin`: 1 postings read, 19 match you
-- `wd:cisco/Cisco_Careers`: 13 postings read, 0 match you (searches: 'intern india' 10, 'intern bangalore' 3)
-- `wd:paypal/jobs`: 30 postings read, 1 match you (searches: 'intern india' 30, 'intern bangalore' 0)
+- `linkedin`: 0 postings read, 20 match you
+- `wd:cisco/Cisco_Careers`: 14 postings read, 0 match you (searches: 'intern india' 11, 'intern bangalore' 3)
+- `wd:mastercard/CorporateCareers`: 30 postings read, 0 match you (searches: 'intern india' 30, 'intern bangalore' 0)
 - `wd:salesforce/External_Career_Site`: 66 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 6) (list cut off at the page limit)
 - `wellfound`: 0 postings read, 0 match you
 - `company boards (Greenhouse / Lever / Ashby)`: 39 read fine, 10 match you
 - `scan timing`: 300 scans in the last 24h, longest gap 0h 25m (the radar loop aims for one every 5 minutes)
+- `alert speed`: 1 alerts in 24h: median 0 min after posting, slowest 0 min (target: under 15)
 - `learned boards`: 1 company boards found from InternDoor apply links and now read directly: cloudsek
 
 </details>
 
 ## Source problems (check slug / network)
-- `atlassian`: ValueError: no listings (feed address changed?) (x963)
-- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x5)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x287)
-- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x7)
-- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x7)
-- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x199)
-- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x182)
-- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x119)
-- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x3)
+- `atlassian`: ValueError: no listings (feed address changed?) (x1115)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x93)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x439)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x113)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x18)
+- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x97)
+- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x9)
