@@ -173,7 +173,8 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WVjl2NWh5WjdQcV9HWG5wVEJ3YUE0MWZ1YUxUSXFyV3pMalh1NVJDbTk1VmN4UUNCdndBaHVmaGJ0U01NcXZqWm5oTUk1bzFIV0hFa29jVEZfYjREazhGODU2bmlDYVVJZEZUU1ZZeVY?oc=5",
    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2FfZUNJU1NHeGJ4TWZRTWJFR2l2WVN1eC1sdjRfbnNrTFdCek1DWmhVZ2pBQ2N1ek5hU3pPOVBFNzB0QkZkOWo4QmRkWXhmb3luN3JWZFc1bjdvUk4zLWlkVE5qV1VrZ3hWaFJadEhBZTl1YXF4TUxnR2pQM3hRWnh3U0dwUGc2bzd4eWtSWDBld1dmTW02VEI3dEhPUkVyZEtuUXBtbFg2UUZhcTc1d3dtSUd3Qi12YTJtTEw3Y2pWalB5dUQ0bWhocnAtcTZSZUV0cy02YnA3RmM0UU0yZzJFUTFCMGhnZ1RMakpwR2NDQnpqX3fSAfsBQVVfeXFMTVhzeENxT2d3MWVsMnAzMXdYNVU3QVQwV29GbGFaVWxPS1psV3ZRZ1NJOTI2SEtocTk3OWd4Yi00RlpMZVhIYjQ3S0lqVTdFQ2M0WF9qTGY2RGhUek1LYWI4TC1XYzIwQm5Ub2dYWW41V2xJc3VYeXp4WHpocGxlTE5aVi04dEc2M1VCRjJ1bjBlVVF1c0RxdTAzcjM1eWtSQklEcGlFaGh5WE5CYzMwVUgxT1JoeDBPRmRNbC14dWt1ZXJQY1dnNFFsS3JjOWg1bVlodGFpMEtTejlnYzV4VFE4LVdxM011a1BJZGQxcE03RWVwQVlkSVdhTU0?oc=5",
    "https://news.google.com/rss/articles/CBMic0FVX3lxTE40NkdveEFTY2xfb0dTM09JaUhaenRHZldWemI4eU9mRmlqdjFyRU9QMHlJYzBXTElaLUZJRFZ1UjZBNVZCZ3RUa04ya295amNkS0ctY2VnQTQxMHE2ejdwZUhDNVRZSUszVXpYWTNFak9WVkk?oc=5",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xRjlOOU9uSzRSS0VRelRaOU9WTVpzQy11R2dEcUNRdEVCVWpuOE1aalRpR2JUZ1QxNTByZFM4TXlNTGJfXzV1aXZxd0hJNUVuQkVvcEQwUHFuTUFvTDZuMmVJNUFTa3JUdnN6cWZ4WVE?oc=5"
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xRjlOOU9uSzRSS0VRelRaOU9WTVpzQy11R2dEcUNRdEVCVWpuOE1aalRpR2JUZ1QxNTByZFM4TXlNTGJfXzV1aXZxd0hJNUVuQkVvcEQwUHFuTUFvTDZuMmVJNUFTa3JUdnN6cWZ4WVE?oc=5",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE54SGRRdTFiYTF3ZF9mUC1WaWtQaDdQSExTRDJOekRSUWowNjNQcHFZbDFNQkVXX050N1F3cFRfY0k2cXVZYzhJZGU2VWlwQVM0NDk1eWRfdzZ2VzFFQ00weXJKTnB0X3JjajVOQldMLTRPMUpFUlE?oc=5"
   ],
   "titles": [
    {
@@ -229,10 +230,6 @@
    "count": 1206,
    "error": "ValueError: no listings (feed address changed?)"
   },
-  "linkedin": {
-   "count": 4,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:adobe/external_experienced": {
    "count": 7,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte"
@@ -282,7 +279,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-29T16:38:45+00:00",
+   "last_seen": "2026-12-29T16:41:45+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1916,8 +1913,6 @@
   "li:4506651404": "2026-12-27T16:00:37+00:00"
  },
  "scan_log": [
-  "2026-12-29T08:45:47+00:00",
-  "2026-12-29T08:47:17+00:00",
   "2026-12-29T08:48:47+00:00",
   "2026-12-29T08:50:17+00:00",
   "2026-12-29T08:51:47+00:00",
@@ -2215,7 +2210,9 @@
   "2026-12-29T16:34:15+00:00",
   "2026-12-29T16:35:45+00:00",
   "2026-12-29T16:37:15+00:00",
-  "2026-12-29T16:38:45+00:00"
+  "2026-12-29T16:38:45+00:00",
+  "2026-12-29T16:40:15+00:00",
+  "2026-12-29T16:41:45+00:00"
  ],
  "source_stats": {
   "ab:linear": {
@@ -2411,6 +2408,11 @@
   "internshala": {
    "capped": false,
    "fetched": 0,
+   "note": ""
+  },
+  "linkedin": {
+   "capped": false,
+   "fetched": 2,
    "note": ""
   },
   "lv:cred": {
