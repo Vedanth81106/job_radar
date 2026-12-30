@@ -235,10 +235,6 @@
    "count": 1350,
    "error": "ValueError: no listings (feed address changed?)"
   },
-  "linkedin": {
-   "count": 2,
-   "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
-  },
   "wd:hpe/Jobsathpe": {
    "count": 674,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp"
@@ -268,7 +264,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-30T15:22:28+00:00",
+   "last_seen": "2026-12-30T15:25:28+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1907,8 +1903,6 @@
   "li:4506651404": "2026-12-27T16:00:37+00:00"
  },
  "scan_log": [
-  "2026-12-30T07:29:31+00:00",
-  "2026-12-30T07:31:01+00:00",
   "2026-12-30T07:32:31+00:00",
   "2026-12-30T07:34:01+00:00",
   "2026-12-30T07:35:31+00:00",
@@ -2206,7 +2200,9 @@
   "2026-12-30T15:17:58+00:00",
   "2026-12-30T15:19:28+00:00",
   "2026-12-30T15:20:58+00:00",
-  "2026-12-30T15:22:28+00:00"
+  "2026-12-30T15:22:28+00:00",
+  "2026-12-30T15:23:58+00:00",
+  "2026-12-30T15:25:28+00:00"
  ],
  "source_stats": {
   "ab:linear": {
