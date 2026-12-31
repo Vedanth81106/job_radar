@@ -179,7 +179,8 @@
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekJSeWNPQWJ6eGV1TElhNzNmWTJfWGNQZGlpeU5PdUFpM3hmaTh4T093QnNHUVJuTnlqWUNzTkd4bDJCX0dOX3FDMlBPYlRWMG5HdUpsYy1IREdEYmQ1STE5Z3NHRmhkMnJCdWpRaWVyT25GZHk2Z3NPNDR4VU1HV2VMNnMxUGhtYkZWU2tR?oc=5",
    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZDBEZEpGSXR3c1JiYmd0N0RxVy1kcTFfRVN4LV8wZGN2TkthM2V1cEJ3OUxYNzNqSnFmMlFKNTg4Z1JFd19XWElxMnRPZG5xblZnUU84cF9kcmNHVHMtVHJhU0drYTVoZ21CUTBGRFVFcGRQdURjYXBqN1JlUnVyN2Nrb2ZtbzdVVTZfZ3ZReGxpakNQNkxpMDdaNXU1Z3RoNmRlNGhNWmZpNDduUllPZmRsdTMtZHFJcnpLTEp0ODNxZEJGbmhiMG5qc1FaZHlKTEFDc3VnbFM5RWlzZjRwMnl0NGwwS25T?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE43VkU2QUtWbHJhWkl0bHZRdjRQMEdidFphU25Db1FFajB3TGs0OVY4VFJwdUR0YVk4b1VSbFg1MUJhNlVRdXl1OHZOVmZaRlllb2hWNTh2OTcxcDRQXzhZY2JOZ3lmUUdIY3lZ?oc=5",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qeFBJWVh4NU5WS0NtNUpSdzRjVHB2WmdDYkxOMTU2ZWQtRkxLUk5oQkdKMm9BRWJpcnNxUUtmcl9OS2szNld5QmlTanlIQ3hSLVM4Wi1mdU45cXllc0pmcm01Y0RsR2tWc09zbm9JNjNpREU4ekVZT0xBVdIBe0FVX3lxTFBZOHpHOXNoamI0R1NNVkUwSmhmWTcxaWJiUXV2cGF4cnJtck5GNmJKYmRsaEY1a1lmN09RVjdLamVWVWtQNFUwTzAyejlZZHJ0RExyWk5xWGk1bzZCQmc0eUtQZHhReDlHYllqMWREMlUwejN1N1dMSHJNWQ?oc=5"
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qeFBJWVh4NU5WS0NtNUpSdzRjVHB2WmdDYkxOMTU2ZWQtRkxLUk5oQkdKMm9BRWJpcnNxUUtmcl9OS2szNld5QmlTanlIQ3hSLVM4Wi1mdU45cXllc0pmcm01Y0RsR2tWc09zbm9JNjNpREU4ekVZT0xBVdIBe0FVX3lxTFBZOHpHOXNoamI0R1NNVkUwSmhmWTcxaWJiUXV2cGF4cnJtck5GNmJKYmRsaEY1a1lmN09RVjdLamVWVWtQNFUwTzAyejlZZHJ0RExyWk5xWGk1bzZCQmc0eUtQZHhReDlHYllqMWREMlUwejN1N1dMSHJNWQ?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkd2RVcU0zX0pYNlVCS1J6NVpFb1pSeVdoX29LaUJoSlVodnZXcHdSRG5OajdvRk9zRmF6SVE1bF9GQ3QtNHRZaVlfNTlXbWJXb1JvY0ZWd1hiV2NzZllPQmpuZWtfRFJlNXZz?oc=5"
   ],
   "titles": [
    {
@@ -236,7 +237,7 @@
    "error": "ValueError: no listings (feed address changed?)"
   },
   "linkedin": {
-   "count": 44,
+   "count": 46,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -292,7 +293,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2026-12-31T02:44:25+00:00",
+   "last_seen": "2026-12-31T02:47:25+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1931,8 +1932,6 @@
   "li:4506651404": "2026-12-27T16:00:37+00:00"
  },
  "scan_log": [
-  "2026-12-30T18:51:28+00:00",
-  "2026-12-30T18:52:58+00:00",
   "2026-12-30T18:54:28+00:00",
   "2026-12-30T18:55:58+00:00",
   "2026-12-30T18:57:28+00:00",
@@ -2230,7 +2229,9 @@
   "2026-12-31T02:39:55+00:00",
   "2026-12-31T02:41:25+00:00",
   "2026-12-31T02:42:55+00:00",
-  "2026-12-31T02:44:25+00:00"
+  "2026-12-31T02:44:25+00:00",
+  "2026-12-31T02:45:55+00:00",
+  "2026-12-31T02:47:25+00:00"
  ],
  "source_stats": {
   "ab:linear": {
