@@ -1,10 +1,11 @@
 @Vedanth81106
 
-# Job Radar daily report - 31 Dec 2026
-**19 companies** hiring interns · 45 open roles · 0 new in 24h · 1 closed in 24h
+# Job Radar daily report - 01 Jan 2027
+**19 companies** hiring interns · 45 open roles · 1 new in 24h · 1 closed in 24h
 
 ## New in the last 24 hours
-_Nothing new._
+- [Software Engineer Intern (Global Payment Infra and SRE) - 2027 Summer](https://www.linkedin.com/jobs/view/4475526151) - ByteDance · San Jose, CA · **7/10**
+  - 🕒 posted 31 Dec 2026, 03:27 PM IST · detected 31 Dec 2026, 03:48 PM IST · 🔔 alert sent 31 Dec 2026, 03:48 PM IST
 
 ## 🏢 Companies hiring interns right now (19)
 
@@ -54,10 +55,12 @@ _Nothing new._
 
 </details>
 
-<details><summary><b>ByteDance</b> (6)</summary>
+<details><summary><b>ByteDance</b> (7)</summary>
 
 - [Software Engineer intern (Global Traffic Architecture) - 2027 Summer](https://www.linkedin.com/jobs/view/4474545813) - ByteDance · San Jose, CA · **7/10**
   - 🕒 posted 26 Dec 2026, 03:48 PM IST · detected 26 Dec 2026, 04:01 PM IST · 🔔 alert sent 26 Dec 2026, 04:01 PM IST
+- [Software Engineer Intern (Global Payment Infra and SRE) - 2027 Summer](https://www.linkedin.com/jobs/view/4475526151) - ByteDance · San Jose, CA · **7/10**
+  - 🕒 posted 31 Dec 2026, 03:27 PM IST · detected 31 Dec 2026, 03:48 PM IST · 🔔 alert sent 31 Dec 2026, 03:48 PM IST
 - [Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start](https://www.linkedin.com/jobs/view/4496865826) - ByteDance · San Jose, CA · **7/10**
   - 🕒 posted 29 Dec 2026, 03:22 PM IST · detected 29 Dec 2026, 03:32 PM IST · 🔔 alert sent 29 Dec 2026, 03:32 PM IST
 - [Multi-Cloud CDN Data Platform Engineer Intern (Global Engineering CDN) - 2026 Fall (BS/MS)](https://www.linkedin.com/jobs/view/4452600425) - ByteDance · San Jose, CA · **6/10**
@@ -98,15 +101,6 @@ _Nothing new._
 
 </details>
 
-<details><summary><b>Qualcomm</b> (2)</summary>
-
-- [Interim Engineering Intern_2027_HW](https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com) - Qualcomm · Bangalore, India, Hyderabad, Telangāna, India · **7/10**
-  - 🕒 posted 09 Sep 2026 · detected 20 Dec 2026, 01:25 AM IST
-- [Interim Engineering Intern_2027_SW](https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com) - Qualcomm · Hyderabad, Telangāna, India · **7/10**
-  - 🕒 posted 10 Dec 2026 · detected 20 Dec 2026, 01:25 AM IST
-
-</details>
-
 <details><summary><b>Red Hat</b> (2)</summary>
 
 - [Apprentice – Associate Data Scientist (AI & Data)](https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138) - Red Hat · Pune - Tower 6, Pune, Tower 6 · **5/10**
@@ -143,6 +137,13 @@ _Nothing new._
 
 - [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) - PayPal · 2 Locations, Bangalore Karnataka India · **7/10**
   - 🕒 posted 10 Nov 2026 · detected 20 Dec 2026, 01:25 AM IST
+
+</details>
+
+<details><summary><b>Qualcomm</b> (1)</summary>
+
+- [Interim Engineering Intern_2027_HW](https://careers.qualcomm.com/careers/job/446719784824?domain=qualcomm.com) - Qualcomm · Bangalore, India, Hyderabad, Telangāna, India · **7/10**
+  - 🕒 posted 09 Sep 2026 · detected 20 Dec 2026, 01:25 AM IST
 
 </details>
 
@@ -203,34 +204,35 @@ _Nothing new._
 _0 more programs open later in the year; see the full list._
 
 ## Closed since yesterday
-- [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) - PayPal · Chennai, Tamil Nadu, India · **7/10**
-  - 🕒 posted 15 Dec 2026 · detected 20 Dec 2026, 09:14 PM IST · 🔔 alert sent 20 Dec 2026, 09:14 PM IST
+- [Interim Engineering Intern_2027_SW](https://careers.qualcomm.com/careers/job/446719785836?domain=qualcomm.com) - Qualcomm · Hyderabad, Telangāna, India · **7/10**
+  - 🕒 posted 10 Dec 2026 · detected 20 Dec 2026, 01:25 AM IST
 
 <details><summary><b>📡 What the radar read this run</b></summary>
 
-- `amazon`: 363 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 209; 'SDE' form 1: 94; 'devops engineer intern' form 4: 2; 'applied scientist' form 1: 69)
+- `amazon`: 363 postings read, 1 match you ('intern' form 1: 4; 'internship' form 1: 275; 'software development engineer' form 1: 210; 'SDE' form 1: 94; 'devops engineer intern' form 4: 2; 'applied scientist' form 1: 69)
 - `indeed`: 0 postings read, 0 match you
 - `interndoor`: 50 postings read, 2 match you
-- `internscan`: 20 postings read, 11 match you
-- `internshala`: 50 postings read, 0 match you
+- `internscan`: 19 postings read, 10 match you
+- `internshala`: 0 postings read, 0 match you
 - `wd:salesforce/External_Career_Site`: 66 postings read, 0 match you (searches: 'intern india' 60, 'intern bangalore' 6) (list cut off at the page limit)
 - `wellfound`: 0 postings read, 0 match you
 - `company boards (Greenhouse / Lever / Ashby)`: 39 read fine, 10 match you
-- `scan timing`: 300 scans in the last 24h, longest gap 0h 26m (the radar loop aims for one every 5 minutes)
+- `scan timing`: 300 scans in the last 24h, longest gap 0h 25m (the radar loop aims for one every 5 minutes)
+- `alert speed`: 1 alerts in 24h: median 21 min after posting, slowest 21 min (target: under 15)
 - `learned boards`: 1 company boards found from InternDoor apply links and now read directly: cloudsek
 
 </details>
 
 ## Source problems (check slug / network)
-- `atlassian`: ValueError: no listings (feed address changed?) (x1421)
-- `linkedin`: ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS (x31)
-- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x48)
-- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x11)
-- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x745)
-- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x36)
-- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x14)
-- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x9)
-- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x48)
-- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x9)
-- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x85)
-- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x6)
+- `atlassian`: ValueError: no listings (feed address changed?) (x1571)
+- `linkedin`: ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS (x43)
+- `wd:adobe/external_experienced`: HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/exte (x9)
+- `wd:cisco/Cisco_Careers`: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisc (x15)
+- `wd:hpe/Jobsathpe`: HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathp (x81)
+- `wd:intel/External`: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/Exte (x4)
+- `wd:mastercard/Campus`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x4)
+- `wd:mastercard/CorporateCareers`: HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/maste (x4)
+- `wd:nvidia/NVIDIAExternalCareerSite`: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NV (x33)
+- `wd:paypal/jobs`: HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jo (x4)
+- `wd:visa/Visa`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/j (x12)
+- `wd:visa/Visa_Talent_Portal`: HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_T (x4)
