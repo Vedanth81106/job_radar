@@ -271,7 +271,7 @@
    "error": "ValueError: no listings (feed address changed?)"
   },
   "linkedin": {
-   "count": 20,
+   "count": 22,
    "error": "ValueError: LinkedIn blocked this IP (HTTP 429); set LINKEDIN_PROXY or run the radar from home / a VPS"
   },
   "wd:adobe/external_experienced": {
@@ -323,7 +323,7 @@
    "elite": true,
    "first_seen": "2026-12-19T19:55:37+00:00",
    "id": "am:10627794",
-   "last_seen": "2027-01-02T00:12:21+00:00",
+   "last_seen": "2027-01-02T00:15:21+00:00",
    "location": "Bengaluru, Karnataka, IND",
    "posted": "2026-12-14",
    "posted_kind": "posted",
@@ -1989,8 +1989,6 @@
   "li:4507858895": "2027-01-01T06:00:23+00:00"
  },
  "scan_log": [
-  "2027-01-01T16:19:27+00:00",
-  "2027-01-01T16:20:57+00:00",
   "2027-01-01T16:22:27+00:00",
   "2027-01-01T16:23:57+00:00",
   "2027-01-01T16:25:27+00:00",
@@ -2288,7 +2286,9 @@
   "2027-01-02T00:07:51+00:00",
   "2027-01-02T00:09:21+00:00",
   "2027-01-02T00:10:51+00:00",
-  "2027-01-02T00:12:21+00:00"
+  "2027-01-02T00:12:21+00:00",
+  "2027-01-02T00:13:51+00:00",
+  "2027-01-02T00:15:21+00:00"
  ],
  "source_stats": {
   "ab:linear": {
